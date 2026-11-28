@@ -19,7 +19,7 @@
 % Edite libremente los textos aqui y recompile en Overleaf (Ctrl + Enter).
 % ==============================================================================
 
-\newcommand{\PosterTitulo}{Aprendizaje multi-instancia en una pasada para detectar c\'ancer en biopsias}
+\newcommand{\PosterTitulo}{Aprendizaje d\'ebilmente supervisado basado en caracter\'isticas intermedias para detectar patolog\'ias en tejidos.}
 \newcommand{\PosterEtapaMencion}{Seminario I $\cdot$ Inform\'atica y Telecomunicaciones}
 \newcommand{\PosterAutorGuia}{Lucas Vicu\~na Fuenzalida $\cdot$ Profesor gu\'ia: Dr. Jorge E. Zambrano Ibuj\'es}
 
@@ -35,7 +35,7 @@ La atenci\'on autom\'atica ubica zonas sospechosas e ignora tejido sano. Aparte,
 }
 
 \newcommand{\VacioNovedad}{%
-Los modelos precisos recortan miles de parches; proponemos analizar la biopsia en una pasada enfocando el tumor con atenci\'on.%
+Caracter\'isticas intermedias captan informaci\'on contextual en lugar de pixeles (para formar bolsas).%
 }
 
 \newcommand{\ObjetivoGeneral}{%
@@ -97,9 +97,9 @@ clasificar biopsias de c\'ancer uniendo extracci\'on r\'apida en una pasada con 
     \includegraphics[width=11.00cm]{assets/logo_fic_blanco.png}%
   };
 
-  % Titulo principal (<= 2 lineas, 62 pt Bold)
-  \node[anchor=north west, inner sep=0pt, text=white, text width=53.40cm] at (3.00, 5.45) {%
-    \fsize{61}{69}\bfseries \PosterTitulo\par
+  % Titulo principal (50 pt Bold, 3 lineas limpias)
+  \node[anchor=north west, inner sep=0pt, text=white, text width=53.40cm] at (3.00, 4.75) {%
+    \fsize{49}{56}\bfseries \PosterTitulo\par
   };
 
   % Etapa, mencion, autor y profesor guia (24 pt)
@@ -140,13 +140,10 @@ clasificar biopsias de c\'ancer uniendo extracci\'on r\'apida en una pasada con 
     \fsize{24}{30}\EstadoArteTexto\par
   };
 
-  % Vacio y novedad (con barra vertical roja)
+  % Destacado con barra vertical roja (texto centrado verticalmente en color oscuro)
   \fill[udpred] (3.00, 38.60) rectangle (3.30, 44.10);
-  \node[anchor=north west, inner sep=0pt, text=udpink] at (4.00, 38.55) {%
-    \fsize{26}{30}\bfseries Vac\'io y novedad%
-  };
-  \node[anchor=north west, inner sep=0pt, text=udpred, text width=25.10cm] at (4.00, 39.80) {%
-    \fsize{30}{36}\bfseries \VacioNovedad\par
+  \node[anchor=west, inner sep=0pt, text=udpink, text width=25.10cm] at (4.00, 41.35) {%
+    \fsize{26}{32}\bfseries \VacioNovedad\par
   };
 
   % Objetivos

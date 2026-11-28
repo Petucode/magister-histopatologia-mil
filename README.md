@@ -17,8 +17,8 @@
 
 ## Póster Científico Oficial — Jornadas de Investigación MCI 2026 (Tamaño A1)
 
-> **Título del afiche:** *«Aprendizaje multi-instancia en una pasada para detectar cáncer en biopsias»*  
-> **Formato oficial UDP:** A1 vertical (`59,4 × 84,1 cm`, 300 DPI, `286 / 300 palabras`, tipografía `Arial` y paleta institucional `#DC3239`)  
+> **Título del afiche:** *«Aprendizaje débilmente supervisado basado en características intermedias para detectar patologías en tejidos.»*  
+> **Formato oficial UDP:** A1 vertical (`59,4 × 84,1 cm`, 300 DPI, `< 300 palabras`, tipografía `Arial` y paleta institucional `#DC3239`)  
 > **Sesión Informática y Telecomunicaciones:** Jueves 3 de diciembre de 2026, 14:00 a 16:00 hrs — Sala de Descanso FIC, UDP.
 
 ### Enlaces Directos de Descarga y Edición Colaborativa
@@ -34,7 +34,7 @@
 | Zona del Póster A1 | Mensaje Central Explicado de Forma Clara | Figura a 300 DPI |
 | :--- | :--- | :--- |
 | **1. Problema y MIL** | En clínica solo se anota el diagnóstico global del paciente, no cada célula; el enfoque **multi-instancia (MIL)** aprende así, pero cortar miles de parches satura los `24 GB` de memoria y promediar esconde focos pequeños. | [fig1_problema.png](poster/latex/assets/fig1_problema.png) |
-| **2. Estado del Arte y Vacío** | Compara ahorro de tiempo vs. capacidad de ubicar el tumor (`Promedio simple`, `Sudharshan 2019`, `Zambrano 2022`, `Ilse · Atención 2018`), destacando el vacío: **analizar la biopsia en una sola pasada enfocando el tumor con atención**. | [fig2_estado_arte.png](poster/latex/assets/fig2_estado_arte.png) |
+| **2. Estado del Arte y Aporte** | Compara ahorro de tiempo vs. ubicación del foco tumoral (`Promedio simple`, `Sudharshan 2019`, `Zambrano 2022`, `Ilse · Atención 2018`), destacando que **las características intermedias captan información contextual en lugar de pixeles (para formar bolsas)**. | [fig2_estado_arte.png](poster/latex/assets/fig2_estado_arte.png) |
 | **3. Propuesta en 4 Pasos** | Flujo directo: **`1. Biopsia entera`** &rarr; **`2. Red corta en 1 pasada`** (capta texturas iniciales) &rarr; **`3. Doble filtro de atención`** (ignora lo sano) &rarr; **`4. Diagnóstico + mapa del tumor`**, separando estrictamente a cada paciente. | [fig3_metodo.png](poster/latex/assets/fig3_metodo.png) |
 | **4. Avance (5 Bases Médicas)** | Gráfico comparativo de las **5 bases histopatológicas estudiadas** (`CAM16` 3,2 M zonas, `NCT-CRC` 107.180, `PCam` 32.768, `BreaKHis` 7.909 base inicial en mama y `MHIST` 3.152), con **`81 pacientes únicos sin mezclar datos`** (`31,4 GB`). | [fig4_avance.png](poster/latex/assets/fig4_avance.png) |
 | **5. Plan (Seminario I → Tesis)** | Hoja de ruta clara sin siglas crípticas: `Problema, método y datos (Nov 26)` &rarr; `Modelo de una pasada (Mar 27)` &rarr; `Filtro de atención propio (May 27)` &rarr; `Primeras pruebas en muestras (Jul 27)` &rarr; `Validación en otras bases (Sep 27)` &rarr; `Defensa (Nov 27)`. | [fig5_plan.png](poster/latex/assets/fig5_plan.png) |
