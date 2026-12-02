@@ -56,6 +56,7 @@ jobs:
           forbidden_ext = (".h5", ".tif", ".tiff", ".npy", ".zip", ".rar", ".tar.gz", ".pptx")
           allowed_poster_files = {
               "poster/poster_lucas_vicuna_mci_2026.pptx",
+              "poster/presentacion_poster_jornadas_mci_2026.pptx",
               "poster/latex/poster_mci_2026_overleaf.zip",
           }
           for p in ws.rglob("*"):

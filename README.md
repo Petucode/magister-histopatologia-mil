@@ -23,6 +23,7 @@
 
 ### Enlaces Directos de Descarga y Edición Colaborativa
 
+- **Presentación Explicativa del Póster («Con Peras y Manzanas» — HTML5 + Guion + Pitch 2 min):** [informe/presentacion_poster_jornadas_mci_2026.html](informe/presentacion_poster_jornadas_mci_2026.html) &bull; **PowerPoint 16:9 Editable:** [poster/Presentacion_Poster_Jornadas_MCI_2026.pptx](poster/Presentacion_Poster_Jornadas_MCI_2026.pptx) &bull; **Guía Oral Rápida:** [informe/guias/guia_exposicion_poster_mci_2026.md](informe/guias/guia_exposicion_poster_mci_2026.md)
 - **Afiche A1 listo para imprenta (PDF):** [poster/Poster_Lucas_Vicuna_MCI_2026_A1.pdf](poster/Poster_Lucas_Vicuna_MCI_2026_A1.pdf) (`https://petucode.github.io/magister-histopatologia-mil/poster/Poster_Lucas_Vicuna_MCI_2026_A1.pdf`)
 - **Edición colaborativa en Overleaf / LaTeX (proyecto compartido en vivo para Profesor Guía):** [Abrir proyecto compartido en Overleaf](https://www.overleaf.com/project/6b08de871072c7dd22c0983e/share#72b7973197d1e1c6aeaa9a4c2b32d2e2dd235212ea7e6247) &bull; [Importar copia desde ZIP](https://www.overleaf.com/docs?snip_uri=https://petucode.github.io/magister-histopatologia-mil/poster/latex/Poster_MCI_2026_Overleaf.zip) &bull; Código fuente: [poster/latex/main.tex](poster/latex/main.tex)
 - **Editor Interactivo Web A1 en Vivo (edición sobre el navegador + contador de 300 palabras):** [poster/editor_poster_a1.html](poster/editor_poster_a1.html) (`https://petucode.github.io/magister-histopatologia-mil/poster/editor_poster_a1.html`)

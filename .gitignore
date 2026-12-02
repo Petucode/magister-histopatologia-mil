@@ -13,6 +13,7 @@
 /poster/Jornadas de Investigación MIG (1).pdf
 *.pptx
 !poster/Poster_Lucas_Vicuna_MCI_2026.pptx
+!poster/Presentacion_Poster_Jornadas_MCI_2026.pptx
 *.rar
 
 # 3. Credenciales y secretos (NUNCA subir a GitHub)
