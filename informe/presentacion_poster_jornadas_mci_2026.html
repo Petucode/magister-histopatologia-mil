@@ -79,7 +79,7 @@
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
     .slide-header {
-      padding: 15px 28px 12px;
+      padding: 14px 28px 11px;
       border-bottom: 2px solid #e2e8f0;
       display: flex;
       align-items: center;
@@ -90,7 +90,7 @@
     }
     .slide-body {
       flex: 1;
-      padding: 20px 28px;
+      padding: 18px 28px;
       overflow-y: auto;
       background: #ffffff;
     }
@@ -110,13 +110,13 @@
       background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
       border-left: 5px solid #d97706;
       border-radius: 12px;
-      padding: 14px 18px;
+      padding: 13px 17px;
     }
     .udp-callout {
       background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
       border-left: 5px solid #DC3239;
       border-radius: 12px;
-      padding: 14px 18px;
+      padding: 13px 17px;
     }
     .tag-pill {
       display: inline-flex;
@@ -137,7 +137,6 @@
       transform: scale(1.015);
       box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
     }
-    /* Modales: Lightbox, Guion Orador, Pitch 2 min e Índice */
     #lightboxModal, #pitchModal, #gridModal {
       display: none;
       position: fixed;
@@ -194,7 +193,7 @@
       <button onclick="prevSlide()" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-bold flex items-center gap-1" title="Anterior (Flecha Izquierda)">
         <i data-lucide="chevron-left" class="w-4 h-4"></i> Ant
       </button>
-      <span id="slideCounter" class="text-xs font-mono bg-slate-800 px-3 py-1.5 rounded-lg text-rose-300 font-bold">Slide 1 / 13</span>
+      <span id="slideCounter" class="text-xs font-mono bg-slate-800 px-3 py-1.5 rounded-lg text-rose-300 font-bold">Slide 1 / 16</span>
       <button onclick="nextSlide()" class="px-2.5 py-1.5 rounded-lg bg-[#DC3239] hover:bg-rose-600 text-white text-xs font-bold flex items-center gap-1" title="Siguiente (Flecha Derecha / Espacio)">
         Sig <i data-lucide="chevron-right" class="w-4 h-4"></i>
       </button>
@@ -215,20 +214,20 @@
   </header>
 
   <div class="progress-bar-track">
-    <div id="progressBar" class="progress-bar-fill" style="width: 7.7%;"></div>
+    <div id="progressBar" class="progress-bar-fill" style="width: 6.25%;"></div>
   </div>
 
   <!-- ESCENARIO DE DIAPOSITIVAS -->
   <main class="stage">
 
     <!-- ==================== SLIDE 1: PORTADA ==================== -->
-    <section class="slide-card active" data-title="Portada y Idea Central">
+    <section class="slide-card active" data-title="Portada e Idea Central">
       <div class="slide-header">
         <div>
           <span class="tag-pill bg-rose-100 text-rose-800">Jornadas de Investigación MCI 2026 &bull; Seminario I &bull; Informática y Telecomunicaciones</span>
           <h1 class="text-2xl md:text-3xl font-black text-slate-900 mt-1">Presentación del Póster: Explicado con «Peras y Manzanas»</h1>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 1 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 1 / 16</span>
       </div>
       <div class="slide-body grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div class="lg:col-span-8 space-y-4">
@@ -246,14 +245,14 @@
           <div class="analogy-box">
             <div class="text-xs font-black uppercase text-amber-800">La idea completa en una sola frase sencilla</div>
             <p class="text-sm md:text-base text-slate-800 mt-1 leading-relaxed">
-              Queremos que el computador ayude a detectar enfermedades en biopsias gigantes <strong>sin obligar al médico a marcar célula por célula</strong> y <strong>sin partir la imagen en miles de pedacitos</strong> que colapsan la memoria: analizamos la muestra en <strong>una sola pasada rápida</strong> y usamos un <strong>filtro de atención</strong> que ilumina las zonas sospechosas.
+              Clasificar tejidos médicos es mucho más difícil que distinguir perros y gatos: queremos ayudar a detectar patologías en biopsias gigantes <strong>sin obligar al médico a etiquetar píxel por píxel</strong>, formando bolsas con <strong>características intermedias con contexto</strong> en una sola pasada y focalizando con <strong>atención con compuerta</strong>.
             </p>
           </div>
 
           <div class="grid grid-cols-3 gap-3 text-center">
             <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
-              <div class="text-xl font-black text-[#DC3239]">4 Reuniones</div>
-              <div class="text-xs text-slate-600 mt-0.5">De la teoría al diseño y datos reales</div>
+              <div class="text-xl font-black text-[#DC3239]">3 Piezas MIL</div>
+              <div class="text-xs text-slate-600 mt-0.5">Backbone intermedio + Atención + Clasificador</div>
             </div>
             <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
               <div class="text-xl font-black text-slate-900">5 Bases Médicas</div>
@@ -261,7 +260,7 @@
             </div>
             <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
               <div class="text-xl font-black text-teal-700">~60 % Ahorro</div>
-              <div class="text-xs text-slate-600 mt-0.5">Meta al usar capas iniciales en 1 pasada</div>
+              <div class="text-xs text-slate-600 mt-0.5">Al cortar la red en capas intermedias</div>
             </div>
           </div>
         </div>
@@ -276,50 +275,119 @@
         <span>Usa las flechas &larr; &rarr; o Espacio para avanzar &bull; Tecla N para ver el Guion</span>
       </div>
       <div class="speaker-note hidden">
-        Hola, buenas tardes. Mi investigación de Magíster, guiada por el profesor Jorge Zambrano, busca ayudar a detectar patologías como el cáncer en biopsias digitales gigantes, pero resolviendo dos cuellos de botella muy prácticos: primero, que los médicos no tienen tiempo para marcar célula por célula en miles de imágenes; y segundo, que los métodos actuales consumen demasiada memoria al cortar cada biopsia en miles de pedacitos. En esta presentación les voy a contar de forma muy simple cómo funciona esto y qué hemos avanzado.
+        Hola, buenas tardes. Mi investigación de Magíster, guiada por el profesor Jorge Zambrano, aborda cómo detectar patologías en biopsias de tejido usando aprendizaje débilmente supervisado y características intermedias de redes neuronales. La idea hoy es explicarlo en palabras muy simples: por qué clasificar tejidos no es nada trivial, cómo funcionan las bolsas MIL, cómo luce por dentro una capa intermedia real y cómo la atención con compuerta filtra lo relevante ahorrando cómputo.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 2: LA TEMÁTICA Y PROBLEMA MÉDICO ==================== -->
-    <section class="slide-card" data-title="El Problema en los Hospitales">
+    <!-- ==================== SLIDE 2: CLASIFICAR TEJIDOS NO ES TRIVIAL (NUEVA) ==================== -->
+    <section class="slide-card" data-title="Clasificar tejidos NO es trivial">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-rose-100 text-rose-800">1. La Temática &bull; ¿Cuál es el problema real?</span>
-          <h2 class="text-2xl font-black text-slate-900 mt-1">Una biopsia digital es gigantesca y el foco enfermo puede ser diminuto</h2>
+          <span class="tag-pill bg-rose-100 text-rose-800">1. Motivación &bull; ¿Por qué es tan difícil este problema?</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Clasificar imágenes de tejidos NO es una tarea trivial</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 2 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 2 / 16</span>
+      </div>
+      <div class="slide-body space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-200 text-emerald-900">Visión Tradicional Fácil</span>
+              <span class="text-xs font-bold text-emerald-800">Cualquiera puede etiquetar</span>
+            </div>
+            <h3 class="text-lg font-black text-slate-900">Manzanas vs. Peras &bull; Perros vs. Gatos</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              Etiquetar fotos cotidianas es una tarea sencilla: <strong>hasta un niño de 4 años</strong> puede distinguir de un vistazo si en la foto hay un perro o un gato, porque el objeto ocupa casi toda la imagen y sus rasgos son obvios.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-rose-50/80 border-2 border-[#DC3239] space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-[#DC3239] text-white">Histopatología Médica</span>
+              <span class="text-xs font-bold text-rose-800">Altísima complejidad</span>
+            </div>
+            <h3 class="text-lg font-black text-slate-900">Un tejido es muchísimo más complejo</h3>
+            <p class="text-sm text-slate-800 leading-relaxed">
+              No es simplemente mirar un color y decir «sano o no sano»: <strong>múltiples características microscópicas propias del tejido</strong> (arquitectura de las glándulas, forma de los núcleos, invasión de bordes, inflamación) definen la patología.
+            </p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-900 text-white space-y-3">
+          <div class="text-xs font-black uppercase tracking-wider text-amber-300">Las 4 dificultades críticas de etiquetar imágenes de tejidos en la vida real</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+            <div class="p-3.5 rounded-xl bg-slate-800 border border-slate-700">
+              <div class="text-xs font-black text-rose-400 uppercase">1. Por píxel y gigantescas</div>
+              <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                Las biopsias digitales tienen cientos de millones de píxeles; marcar bordes exactos exige pintar píxel por píxel.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-800 border border-slate-700">
+              <div class="text-xs font-black text-amber-300 uppercase">2. Solo médicos expertos</div>
+              <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                No sirve crowdsourcing común: únicamente médicos anatomopatólogos con años de formación pueden etiquetarlas.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-800 border border-slate-700">
+              <div class="text-xs font-black text-teal-300 uppercase">3. Muy demandante</div>
+              <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                Requiere trabajo especializado agotador y escaso en hospitales con alta carga asistencial diaria.
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-800 border border-rose-500/60">
+              <div class="text-xs font-black text-rose-300 uppercase">4. Sin consenso profesional</div>
+              <p class="text-xs text-slate-200 mt-1.5 leading-relaxed">
+                En lesiones fronterizas <strong>ni siquiera los especialistas coinciden al 100 %</strong> (como veremos en nuestra base MHIST con 7 patólogos).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>Por qué necesitamos métodos que no dependan de etiquetas píxel por píxel</span>
+        <span>Motivación Clínica Central</span>
+      </div>
+      <div class="speaker-note hidden">
+        Partamos por una pregunta básica: ¿por qué clasificar tejidos no es una tarea trivial? En inteligencia artificial clásica, etiquetar manzanas y peras, o perros y gatos, es súper fácil: un niño de cuatro años lo hace en un segundo. En cambio, un tejido humano al microscopio no es una etiqueta obvia de sano o enfermo: depende de muchísimas características sutiles de sus células y su estructura. Además, etiquetar tejidos tiene cuatro barreras enormes: las imágenes son gigantescas y se marcan por píxel, solo médicos patólogos expertos pueden hacerlo, es un trabajo extremadamente demandante y, para colmo, muchas veces ni siquiera hay consenso total entre los propios profesionales.
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: TAMAÑO GIGAPÍXEL Y MEMORIA ==================== -->
+    <section class="slide-card" data-title="Imágenes Gigantes y Memoria 24 GB">
+      <div class="slide-header">
+        <div>
+          <span class="tag-pill bg-rose-100 text-rose-800">2. El Desafío Computacional &bull; Escala y Memoria</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Una biopsia es gigantesca y cortarla en miles de recortes satura la memoria</h2>
+        </div>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 3 / 16</span>
       </div>
       <div class="slide-body grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div class="lg:col-span-6 space-y-4">
           <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
-            <h3 class="font-black text-slate-900 text-base">¿Qué pasa cuando digitalizamos una biopsia al microscopio?</h3>
+            <h3 class="font-black text-slate-900 text-base">¿Qué tan grande es una biopsia escaneada?</h3>
             <p class="text-sm text-slate-700 leading-relaxed">
-              Una lámina médica escaneada completa puede medir hasta <strong>100.000 &times; 100.000 píxeles</strong> (más que miles de fotos de celular juntas) y pesar varios gigabytes.
-            </p>
-            <p class="text-sm text-slate-700 leading-relaxed">
-              Dentro de todo ese tejido, la zona maligna a veces ocupa <strong>menos del 1 % o 2 %</strong> del área total, rodeada de tejido completamente sano.
+              Una lámina médica digitalizada puede medir hasta <strong>100.000 &times; 100.000 píxeles</strong> y pesar varios gigabytes, donde el foco enfermo a veces ocupa <strong>menos del 1 % o 2 %</strong> del área total.
             </p>
           </div>
 
           <div class="analogy-box">
             <div class="text-xs font-black uppercase text-amber-800">Analogía del Estadio Nacional</div>
             <p class="text-sm text-slate-800 mt-1 leading-relaxed">
-              Imaginen sacar una foto aérea ultra nítida de todo el <strong>Estadio Nacional lleno de pasto</strong>, donde hay <strong>una sola hormiga roja</strong> escondida. Si achicas toda la foto al tamaño de WhatsApp para que quepa en el computador, la hormiga desaparece por completo. No podemos simplemente achicar la imagen.
+              Es como buscar <strong>una sola hormiga roja</strong> en una foto aérea de todo el <strong>Estadio Nacional</strong>. Si achicas la foto para que quepa en memoria, la hormiga desaparece; no podemos simplemente reducir la resolución.
             </p>
           </div>
 
           <div class="udp-callout">
-            <div class="text-xs font-black uppercase text-rose-800">Doble problema para la Inteligencia Artificial</div>
-            <ul class="text-sm text-slate-800 mt-1.5 space-y-1 list-disc pl-5">
-              <li><strong>Falta de marcas detalladas:</strong> Pedirle a un patólogo que dibuje el borde exacto de cada célula maligna toma horas por paciente.</li>
-              <li><strong>Falta de memoria:</strong> Meter esa foto gigante de golpe o en miles de recortes satura incluso tarjetas gráficas potentes de <strong>24 GB</strong>.</li>
-            </ul>
+            <div class="text-xs font-black uppercase text-rose-800">¿Por qué aparece el tope de 24 GB en nuestro gráfico?</div>
+            <p class="text-sm text-slate-800 mt-1 leading-relaxed">
+              Porque procesar una biopsia cortándola en miles de recortes independientes exige guardar miles de activaciones a la vez, superando incluso los <strong>24 GB de memoria</strong> de una tarjeta gráfica de alta gama (como una RTX 4090).
+            </p>
           </div>
         </div>
 
         <div class="lg:col-span-6 flex flex-col items-center">
           <img src="../poster/latex/assets/fig1_problema.png" alt="Figura 1 del Póster: El Desafío MIL y Límite de Memoria" onclick="openLightbox(this.src, this.alt)" class="zoomable w-full rounded-xl border border-slate-200 shadow-md bg-white p-2" />
-          <p class="text-xs text-slate-500 mt-2 text-center">Figura 1 de nuestro póster: una sola etiqueta por paciente a la izquierda y el salto de memoria al cortar miles de parches a la derecha.</p>
+          <p class="text-xs text-slate-500 mt-2 text-center">Figura 1 de nuestro póster: una etiqueta global por paciente y explosión de memoria frente a nuestra propuesta.</p>
         </div>
       </div>
       <div class="slide-footer">
@@ -327,35 +395,35 @@
         <span>Reuniones 25 Sep y 08 Oct</span>
       </div>
       <div class="speaker-note hidden">
-        Primero entendamos el problema médico. Cuando un hospital escanea una biopsia por microscopio, la imagen es tan grande como fotografiar cada brizna de pasto del Estadio Nacional. Y muchas veces el tumor incipiente es como una sola hormiga roja en medio de todo ese pasto. Si achicamos la imagen, borramos el cáncer; si le pedimos al médico que dibuje dónde está cada célula mala, no le alcanza la vida; y si metemos todo en bruto al computador, reventamos la memoria gráfica.
+        A esa dificultad médica se suma un problema computacional directo. Una biopsia escaneada es tan grande como fotografiar cada pasto del Estadio Nacional buscando una sola hormiga roja. Si achicamos la foto, borramos las células malignas; y si la partimos en cinco mil o diez mil recortes para analizarlos todos juntos, superamos rápidamente el tope de veinticuatro gigabytes de una tarjeta gráfica profesional.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 3: APRENDIZAJE DÉBILMENTE SUPERVISADO ==================== -->
+    <!-- ==================== SLIDE 4: APRENDIZAJE DÉBILMENTE SUPERVISADO ==================== -->
     <section class="slide-card" data-title="¿Qué es Supervisión Débil?">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-indigo-100 text-indigo-800">2. Concepto Clave &bull; Supervisión Débil</span>
+          <span class="tag-pill bg-indigo-100 text-indigo-800">3. Concepto Clave &bull; Supervisión Débil</span>
           <h2 class="text-2xl font-black text-slate-900 mt-1">¿Qué significa «Aprendizaje Débilmente Supervisado»?</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 3 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 4 / 16</span>
       </div>
       <div class="slide-body space-y-5">
         <p class="text-sm md:text-base text-slate-700">
-          Es enseñar a un modelo de Inteligencia Artificial usando <strong>solo la información general que ya existe en la ficha médica del hospital</strong>, sin exigir dibujos manuales zona por zona:
+          Como etiquetar por píxel es inviable, entrenamos a la red usando <strong>únicamente el diagnóstico global que ya existe en la ficha médica del paciente</strong>:
         </p>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="p-5 rounded-2xl bg-slate-50 border-2 border-slate-200 space-y-3">
             <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 text-slate-800">Enfoque Tradicional (Supervisión Fuerte)</span>
-              <span class="text-xs font-bold text-rose-600">Muy caro e inviable</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-slate-200 text-slate-800">Supervisión Fuerte (Por Píxel)</span>
+              <span class="text-xs font-bold text-rose-600">Cuello de botella experto</span>
             </div>
-            <h3 class="text-lg font-black text-slate-900">El médico debe marcar cada pedacito</h3>
+            <h3 class="text-lg font-black text-slate-900">Exige marcar cada recorte a mano</h3>
             <div class="grid grid-cols-4 gap-2 p-3 bg-white rounded-xl border border-slate-200 text-center text-xs font-bold">
               <div class="p-2 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Sano</div>
               <div class="p-2 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Sano</div>
-              <div class="p-2 rounded bg-rose-100 text-rose-800 border-2 border-rose-400">Tumor</div>
+              <div class="p-2 rounded bg-rose-100 text-rose-800 border-2 border-rose-400">Patología</div>
               <div class="p-2 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Sano</div>
               <div class="p-2 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Sano</div>
               <div class="p-2 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Sano</div>
@@ -363,16 +431,16 @@
               <div class="p-2 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Sano</div>
             </div>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Para entrenar, alguien tuvo que revisar miles de cuadritos uno por uno y ponerle etiqueta a cada uno. En hospitales reales casi nunca existen esas marcas detalladas.
+              Un patólogo tendría que revisar miles de zonas por biopsia y etiquetar cada una antes de poder entrenar.
             </p>
           </div>
 
           <div class="p-5 rounded-2xl bg-rose-50/60 border-2 border-[#DC3239] space-y-3">
             <div class="flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#DC3239] text-white">Nuestro Enfoque (Supervisión Débil)</span>
-              <span class="text-xs font-bold text-emerald-700">Realista en clínica</span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#DC3239] text-white">Supervisión Débil (Nuestro Enfoque)</span>
+              <span class="text-xs font-bold text-emerald-700">Escalable en hospitales</span>
             </div>
-            <h3 class="text-lg font-black text-slate-900">Solo sabemos el diagnóstico final del paciente</h3>
+            <h3 class="text-lg font-black text-slate-900">Solo conocemos la etiqueta global de la muestra</h3>
             <div class="grid grid-cols-4 gap-2 p-3 bg-white rounded-xl border border-rose-200 text-center text-xs font-bold">
               <div class="p-2 rounded bg-slate-100 text-slate-500">?</div>
               <div class="p-2 rounded bg-slate-100 text-slate-500">?</div>
@@ -384,18 +452,18 @@
               <div class="p-2 rounded bg-slate-100 text-slate-500">?</div>
             </div>
             <div class="text-center py-1.5 rounded-lg bg-[#DC3239] text-white text-xs font-black">
-              Única pista conocida: «Este paciente dio Positivo»
+              Única etiqueta disponible: «Muestra con Patología»
             </div>
             <p class="text-sm text-slate-700 leading-relaxed">
-              Aprovechamos el informe diagnóstico que el hospital <strong>ya redacta todos los días</strong>, y el modelo debe descubrir por sí solo qué región interna causó la enfermedad.
+              No sabemos de antemano dónde está la lesión, pero el modelo aprende a detectarla comparando pacientes sanos y enfermos.
             </p>
           </div>
         </div>
 
         <div class="analogy-box">
-          <div class="text-xs font-black uppercase text-amber-800">En palabras simples</div>
+          <div class="text-xs font-black uppercase text-amber-800">En resumen</div>
           <p class="text-sm text-slate-800 mt-0.5">
-            Se llama <strong>«débilmente supervisado»</strong> no porque el modelo sea débil, sino porque la <strong>pista que le damos es general</strong>: le decimos <em>«en esta lámina hay enfermedad»</em>, pero no le damos las coordenadas exactas.
+            Se llama <strong>«débilmente supervisado»</strong> porque la señal de entrenamiento es general (nivel paciente/lámina), evitando el etiquetado manual por píxel.
           </p>
         </div>
       </div>
@@ -404,188 +472,297 @@
         <span>Informe MIL &bull; Reunión 08 Oct</span>
       </div>
       <div class="speaker-note hidden">
-        Aquí aparece el primer término del título de nuestro póster: Aprendizaje Débilmente Supervisado. ¿Por qué se llama así? En la inteligencia artificial común, a la máquina hay que darle todo masticado: marcarle cada célula buena y cada célula mala. Eso es supervisión fuerte y es carísimo. En cambio, en supervisión débil usamos únicamente la nota final del médico en la ficha del paciente: sano o con patología. La pista es global, y la red tiene que aprender sola dónde está el problema adentro.
+        Para no pedirle al médico que pinte píxel por píxel, recurrimos al Aprendizaje Débilmente Supervisado. En lugar de supervisión fuerte donde cada pedacito tiene etiqueta, acá solo le damos al modelo el resultado final del informe médico: si la muestra tiene patología o está sana. Con esa pista global, el sistema debe descubrir solo qué parte interna explica el diagnóstico.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 4: QUÉ ES MIL Y LAS BOLSAS ==================== -->
-    <section class="slide-card" data-title="¿Qué es MIL y las Bolsas?">
+    <!-- ==================== SLIDE 5: PARADIGMA MIL (BOLSAS + INTERPRETABILIDAD) ==================== -->
+    <section class="slide-card" data-title="Paradigma MIL: Bolsas e Interpretabilidad">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-amber-100 text-amber-800">3. Aprendizaje Multi-Instancia (MIL) &bull; Las Bolsas</span>
-          <h2 class="text-2xl font-black text-slate-900 mt-1">¿Qué es MIL y qué significa armar «Bolsas»?</h2>
+          <span class="tag-pill bg-amber-100 text-amber-800">4. Paradigma MIL &bull; Bolsas (Bags), Instancias e Interpretabilidad</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">¿Cómo trabaja el Paradigma MIL con «Bolsas» (Bags)?</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 4 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 5 / 16</span>
       </div>
       <div class="slide-body grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-        <div class="lg:col-span-7 space-y-4">
-          <div class="analogy-box">
-            <div class="text-xs font-black uppercase text-amber-800">La Analogía del Cajón de Manzanas de Exportación</div>
-            <p class="text-sm text-slate-800 mt-1.5 leading-relaxed">
-              Imaginen una planta exportadora que revisa <strong>cajones cerrados con 100 manzanas</strong>:
-            </p>
-            <ul class="text-sm text-slate-800 mt-2 space-y-1.5 list-disc pl-5">
-              <li><strong>Cajón Aprobado (Sano):</strong> Solo si <strong>las 100 manzanas</strong> están sanas.</li>
-              <li><strong>Cajón Rechazado (Patología):</strong> Basta con que <strong>al menos 1 manzana tenga hongo</strong> para rechazar todo el cajón, aunque las otras 99 estén perfectas.</li>
+        <div class="lg:col-span-7 space-y-3.5">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+            <div class="text-xs font-black uppercase text-indigo-700">Reglas fundamentales del Paradigma MIL (Dietterich, 1997)</div>
+            <ul class="text-sm text-slate-800 space-y-2 list-disc pl-5 leading-relaxed">
+              <li><strong>¿Qué es una Bolsa (Bag)?</strong> Se forma de múltiples <strong>instancias</strong> (en el enfoque clásico, cada instancia es un recorte de la imagen gigantesca).</li>
+              <li><strong>Bolsa con Patología (+):</strong> Si <strong>al menos una instancia</strong> presenta rasgos patológicos, toda la bolsa se considera con patología.</li>
+              <li><strong>Bolsa Sana (&minus;):</strong> Únicamente cuando <strong>ninguna instancia</strong> está marcada o alterada.</li>
+              <li><strong>De clasificar bolsas a la Interpretabilidad:</strong> El modelo aprende primero a clasificar bolsas completas y, como resultado, ganamos <strong>interpretabilidad</strong> (identificar qué instancias activaron la alerta para mostrárselas al médico).</li>
             </ul>
           </div>
 
-          <div class="grid grid-cols-3 gap-3">
-            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-              <div class="text-xs font-bold uppercase text-[#DC3239]">La «Bolsa» (Bag)</div>
-              <div class="text-base font-black text-slate-900 mt-1">El Paciente / Biopsia</div>
-              <p class="text-xs text-slate-600 mt-1">Es el conjunto completo (el cajón). Tiene una sola etiqueta conocida: sano o enfermo.</p>
-            </div>
-            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-              <div class="text-xs font-bold uppercase text-indigo-700">Las «Instancias»</div>
-              <div class="text-base font-black text-slate-900 mt-1">Las Zonas Internas</div>
-              <p class="text-xs text-slate-600 mt-1">Son las partes pequeñas dentro de la muestra (cada fruta dentro del cajón).</p>
-            </div>
-            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-              <div class="text-xs font-bold uppercase text-teal-700">La Regla MIL</div>
-              <div class="text-base font-black text-slate-900 mt-1">Basta 1 Positiva</div>
-              <p class="text-xs text-slate-600 mt-1">Nacida en química para moléculas (<em>Dietterich, 1997</em>), calza perfecto con el cáncer.</p>
-            </div>
+          <div class="analogy-box">
+            <div class="text-xs font-black uppercase text-amber-800">Analogía del Cajón de Manzanas</div>
+            <p class="text-sm text-slate-800 mt-1 leading-relaxed">
+              El cajón cerrado es la <strong>bolsa</strong> y cada manzana adentro es una <strong>instancia</strong>: basta <strong>una sola manzana mala</strong> para rechazar el cajón entero; solo es sano si todas están sanas.
+            </p>
           </div>
         </div>
 
         <div class="lg:col-span-5 p-5 rounded-2xl bg-slate-900 text-white space-y-4">
-          <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Dos Cajones vistos por dentro</div>
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Clasificación de Bolsas + Interpretabilidad</div>
           <div class="p-3.5 rounded-xl bg-slate-800 border border-emerald-500/40">
             <div class="flex justify-between items-center mb-2">
-              <span class="text-sm font-bold text-emerald-300">Bolsa Paciente A &rarr; SANO</span>
-              <span class="text-xs bg-emerald-500/20 text-emerald-200 px-2 py-0.5 rounded">0 zonas malas</span>
+              <span class="text-sm font-bold text-emerald-300">Bolsa Sana</span>
+              <span class="text-xs bg-emerald-500/20 text-emerald-200 px-2 py-0.5 rounded">Ninguna instancia marcada</span>
             </div>
             <div class="flex gap-2">
-              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs">Sano</span>
-              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs">Sano</span>
-              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs">Sano</span>
-              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs">Sano</span>
+              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs">Sana</span>
+              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs">Sana</span>
+              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs">Sana</span>
+              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs">Sana</span>
             </div>
           </div>
 
           <div class="p-3.5 rounded-xl bg-slate-800 border border-rose-500/60">
             <div class="flex justify-between items-center mb-2">
-              <span class="text-sm font-bold text-rose-300">Bolsa Paciente B &rarr; PATOLOGÍA</span>
-              <span class="text-xs bg-rose-500/30 text-rose-200 px-2 py-0.5 rounded">Al menos 1 zona mala</span>
+              <span class="text-sm font-bold text-rose-300">Bolsa con Patología</span>
+              <span class="text-xs bg-rose-500/30 text-rose-200 px-2 py-0.5 rounded">Al menos 1 instancia positiva</span>
             </div>
             <div class="flex gap-2">
-              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs text-slate-300">Sano</span>
-              <span class="flex-1 py-2 rounded bg-[#DC3239] text-center text-xs font-black text-white shadow">Foco</span>
-              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs text-slate-300">Sano</span>
-              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs text-slate-300">Sano</span>
+              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs text-slate-300">Sana</span>
+              <span class="flex-1 py-2 rounded bg-[#DC3239] text-center text-xs font-black text-white shadow ring-2 ring-amber-300">Foco (!)</span>
+              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs text-slate-300">Sana</span>
+              <span class="flex-1 py-2 rounded bg-emerald-900/60 text-center text-xs text-slate-300">Sana</span>
             </div>
           </div>
-          <p class="text-xs text-slate-300 leading-relaxed">
-            Al comparar cientos de bolsas sanas contra bolsas enfermas, la red deduce qué patrón se repite solo en las bolsas enfermas.
+
+          <div class="p-3 rounded-xl bg-teal-950/70 border border-teal-500/40 text-xs text-teal-200 leading-relaxed">
+            <strong>Interpretabilidad clínica:</strong> Al señalar qué instancia pesó más en la bolsa, el patólogo puede auditar visualmente el porqué del diagnóstico.
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>Multiple Instance Learning (MIL) &bull; Bolsas, Instancias e Interpretabilidad</span>
+        <span>Reuniones 25 Sep y 08 Oct</span>
+      </div>
+      <div class="speaker-note hidden">
+        El marco que hace posible esto se llama Paradigma MIL, o aprendizaje de múltiples instancias, que trabaja con bolsas o bags. Una bolsa agrupa muchas instancias de la imagen. La regla es muy clara: una bolsa tiene patología si al menos una instancia tiene patología, y se considera sana solo si ninguna instancia está alterada. Lo potente es que el modelo aprende a clasificar bolsas completas y después nos entrega interpretabilidad: podemos abrir la bolsa y mostrarle al médico exactamente cuál instancia disparó la alerta.
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: DE PÍXELES LOCALES A CARACTERÍSTICAS INTERMEDIAS (NUEVA) ==================== -->
+    <section class="slide-card" data-title="Bolsas con Características Intermedias (CI)">
+      <div class="slide-header">
+        <div>
+          <span class="tag-pill bg-rose-100 text-rose-800">5. Nuestra Idea Central &bull; ¿Cómo formamos las Bolsas?</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Formar bolsas a partir de Características Intermedias (CI) de redes preentrenadas</h2>
+        </div>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 6 / 16</span>
+      </div>
+      <div class="slide-body space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="p-5 rounded-2xl bg-slate-100 border-2 border-slate-300 space-y-2.5">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-slate-300 text-slate-900">Enfoque Original en MIL</span>
+            <h3 class="text-lg font-black text-slate-900">Instancias = Recortes crudos de píxeles</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              En el método clásico se corta físicamente la imagen en parches pequeños independientes. Cada instancia tiene <strong>únicamente información local encerrada en su borde</strong>: no sabe nada del tejido que la rodea y obliga a procesar miles de recortes uno por uno.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-rose-50 border-2 border-[#DC3239] space-y-2.5">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#DC3239] text-white">Nuestra Propuesta</span>
+            <h3 class="text-lg font-black text-slate-900">Instancias en el espacio de Características Intermedias</h3>
+            <p class="text-sm text-slate-800 leading-relaxed">
+              En vez de cortar píxeles, pasamos la muestra por las primeras capas de una red y armamos las instancias en ese <strong>espacio de características intermedias</strong>, donde cada punto ya <strong>concentra contexto vecinal de la imagen</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="analogy-box">
+          <div class="text-xs font-black uppercase text-amber-800">¿Qué son exactamente las Características Intermedias (CI)?</div>
+          <p class="text-sm text-slate-800 mt-1.5 leading-relaxed">
+            Una <strong>red neuronal preentrenada</strong> es una <strong>máquina muy bien diseñada para extraer características en todos los niveles</strong> (desde trazos simples hasta formas complejas). Se ha demostrado científicamente (<em>Zambrano et al., 2022</em>) que las <strong>características de bajo y medio nivel ya contienen riquísima información</strong> de bordes, granos, densidades y texturas celulares sin necesidad de volver a entrenar la red.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-sm font-black text-slate-900">Más Contexto</div>
+            <div class="text-xs text-slate-600 mt-0.5">Cada celda intermedia ya integró a sus vecinos</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-sm font-black text-[#DC3239]">Sin Reentrenar</div>
+            <div class="text-xs text-slate-600 mt-0.5">Aprovecha detectores universales ya aprendidos</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="text-sm font-black text-teal-700">1 Sola Pasada</div>
+            <div class="text-xs text-slate-600 mt-0.5">Evita las capas finales pesadas (~60 % más rápido)</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>Píxeles Locales vs. Espacio de Características Intermedias con Contexto</span>
+        <span>Aporte Conceptual del Póster</span>
+      </div>
+      <div class="speaker-note hidden">
+        Aquí está el giro principal de nuestra propuesta. En el MIL original, la bolsa se llena con recortes crudos de imagen, que solo tienen información local aislada: es como mirar por un tubito sin ver qué pasa al lado. Nuestra propuesta es formar la bolsa en el espacio de las características intermedias, que sí concentran contexto de la imagen alrededor. ¿Y qué son estas características intermedias? Una red preentrenada es una máquina muy bien diseñada para extraer información en todos los niveles, y ya está demostrado que sus capas bajas e intermedias guardan información riquísima de texturas y formas celulares sin tener que reentrenarla.
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7: EJEMPLO VISUAL REAL DE CAPA INTERMEDIA (NUEVA) ==================== -->
+    <section class="slide-card" data-title="Ejemplo Real de Capa Intermedia CNN">
+      <div class="slide-header">
+        <div>
+          <span class="tag-pill bg-teal-100 text-teal-800">6. Ejemplo Visual Real &bull; Mirando dentro de la Red Neuronal</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">¿Cómo se ve una Capa Intermedia real dentro de una Red Neuronal?</h2>
+        </div>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 7 / 16</span>
+      </div>
+      <div class="slide-body flex flex-col justify-between space-y-3.5">
+        <div class="p-2.5 rounded-2xl bg-white border-2 border-slate-200 shadow-sm flex flex-col items-center">
+          <img src="../figures/00_Resumen/ejemplo_capa_intermedia_cnn.png" alt="Ejemplo real de activaciones en capas iniciales, intermedias y finales de ResNet-50 sobre biopsia real" onclick="openLightbox(this.src, this.alt)" class="zoomable max-h-[395px] w-auto rounded-lg" />
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="font-black text-teal-800 uppercase">1&ndash;2. Píxeles y Nivel Inicial (~5 %)</span>
+            <p class="text-slate-700 mt-1 leading-relaxed">
+              Los píxeles originales solo tienen color puntual; las primerísimas capas resaltan membranas y contornos finos (color verde/amarillo), pero aún muy locales.
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50 border-2 border-[#DC3239]">
+            <span class="font-black text-[#DC3239] uppercase">3. Capa Intermedia (~33 % &bull; ¡Nuestro Corte!)</span>
+            <p class="text-slate-800 mt-1 leading-relaxed">
+              Une textura celular + contexto vecinal. Cada cuadrícula blanca pasa directo a ser <strong>1 instancia de nuestra Bolsa MIL</strong> (en celeste, un nido celular activo).
+            </p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="font-black text-slate-700 uppercase">4. Capas Finales (100 % &bull; Se Omiten)</span>
+            <p class="text-slate-700 mt-1 leading-relaxed">
+              Pierden detalle espacial (bloques grises borrosos pensados para reconocer perros o autos). Al no calcularlas, <strong>ahorramos ~60 % de cómputo</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>Activaciones reales extraídas con ResNet-50 preentrenada sobre biopsia real de BreaKHis</span>
+        <span>Clic en la figura para ver en pantalla completa</span>
+      </div>
+      <div class="speaker-note hidden">
+        Para que no quede en abstracto, aquí pasamos una biopsia real de nuestra base de datos por una red ResNet-50 preentrenada para ver qué ocurre adentro. A la izquierda está la biopsia en píxeles crudos. En el segundo panel, las capas iniciales detectan bordes y membranas muy finas. En el tercer panel rojo está la Capa Intermedia, alrededor del primer tercio de la red: fíjense cómo enciende los grupos densos de células conservando su posición y el contexto de sus vecinos; cada celda de esa grilla blanca es una instancia de nuestra bolsa. Y a la derecha vemos las capas finales que nosotros cortamos y omitimos: son borrosas y pesadas, así que al detenernos antes ahorramos cerca de sesenta por ciento del cálculo.
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 8: LAS 3 PARTES DE UN MODELO MIL (NUEVA) ==================== -->
+    <section class="slide-card" data-title="Las 3 Partes de un Modelo MIL">
+      <div class="slide-header">
+        <div>
+          <span class="tag-pill bg-indigo-100 text-indigo-800">7. Arquitectura MIL &bull; Cómo se conectan las piezas</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Todo modelo MIL tiene 3 partes (y por qué necesitamos Atención)</h2>
+        </div>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 8 / 16</span>
+      </div>
+      <div class="slide-body space-y-4">
+        <p class="text-sm text-slate-700">
+          Extraer características intermedias no basta por sí solo: también necesitamos <strong>focalizar esa selección de características</strong> dentro de las <strong>3 etapas clásicas de cualquier arquitectura MIL</strong>:
+        </p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 items-stretch">
+          <!-- PARTE 1: BACKBONE -->
+          <div class="p-4 rounded-2xl bg-rose-50 border-2 border-[#DC3239] flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-[#DC3239] text-white text-xs font-black">PARTE 1</span>
+                <span class="text-xs font-bold text-[#DC3239]">¡Aquí modificamos!</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900">1. Backbone (Extractor)</h3>
+              <p class="text-xs text-slate-800 leading-relaxed">
+                Transforma la imagen en vectores de características. En vez de pasar miles de recortes hasta la capa final, <strong>truncamos el backbone en sus capas intermedias</strong> en una sola pasada rápida con contexto.
+              </p>
+            </div>
+            <div class="mt-3 p-2.5 rounded-xl bg-white border border-rose-200 text-xs text-slate-700 font-semibold text-center">
+              Biopsia &rarr; Mapa de Características Intermedias (Bolsa)
+            </div>
+          </div>
+
+          <!-- PARTE 2: AGREGADOR -->
+          <div class="p-4 rounded-2xl bg-amber-50/80 border-2 border-amber-400 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-amber-600 text-white text-xs font-black">PARTE 2</span>
+                <span class="text-xs font-bold text-amber-800">Focalización clave</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900">2. Agregador</h3>
+              <p class="text-xs text-slate-800 leading-relaxed">
+                <strong>Une las características de todas las instancias en un solo vector fijo</strong> que resume la bolsa. Tres opciones históricas:
+              </p>
+              <ul class="text-xs space-y-1.5 mt-1">
+                <li class="p-1.5 rounded bg-white border border-slate-200 text-slate-600"><strong>&times; Mean Pooling (Promedio):</strong> Diluye tumores chicos en tejido sano (1 gota roja en un jarro de agua).</li>
+                <li class="p-1.5 rounded bg-white border border-slate-200 text-slate-600"><strong>&times; Max Pooling (Máximo):</strong> Falla ante manchas de tinta o ruido aislado.</li>
+                <li class="p-1.5 rounded bg-rose-100 border border-[#DC3239] text-slate-900 font-bold"><strong>&check; Atención con Compuerta:</strong> Elige la información interesante y descarta lo irrelevante.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- PARTE 3: CLASIFICADOR -->
+          <div class="p-4 rounded-2xl bg-slate-50 border-2 border-slate-300 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded bg-slate-800 text-white text-xs font-black">PARTE 3</span>
+                <span class="text-xs font-bold text-slate-600">Decisión final</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900">3. Clasificador (Red Neuronal)</h3>
+              <p class="text-xs text-slate-700 leading-relaxed">
+                Es una red neuronal liviana que recibe únicamente ese <strong>vector fijo ya filtrado</strong> por la atención y emite la predicción final de la bolsa (<em>Sana</em> vs. <em>Con Patología</em>).
+              </p>
+            </div>
+            <div class="mt-3 p-2.5 rounded-xl bg-white border border-slate-200 text-xs text-slate-700 font-semibold text-center">
+              Vector Fijo &rarr; Diagnóstico + Mapa Interpretable
+            </div>
+          </div>
+        </div>
+
+        <div class="udp-callout">
+          <p class="text-xs md:text-sm text-slate-900 leading-relaxed">
+            <strong>¿Por qué esta combinación es tan eficiente?</strong> Como ni un promedio ni un máximo sirven en tejidos complejos, la <strong>atención con compuerta</strong> selecciona qué rasgos de las capas intermedias importan y apaga el fondo irrelevante, manteniendo un cálculo liviano que <strong>aumenta la velocidad total</strong>.
           </p>
         </div>
       </div>
       <div class="slide-footer">
-        <span>Multiple Instance Learning (MIL) &bull; Dietterich et al. (1997)</span>
-        <span>Reuniones 25 Sep y 08 Oct</span>
-      </div>
-      <div class="speaker-note hidden">
-        ¿Y cómo resolvemos la supervisión débil? Con Aprendizaje Multi-Instancia, o MIL. Imaginen cajones de exportación con cien manzanas adentro: el cajón completo es la bolsa, y cada manzana es una instancia. Si las cien están sanas, el cajón pasa; pero basta una sola manzana con hongo para rechazar el cajón. Aunque nadie nos diga cuál manzana venía mala, si comparamos muchos cajones aprobados contra muchos rechazados, podemos aprender a reconocer el hongo. En medicina, la biopsia del paciente es la bolsa y sus pequeñas regiones internas son las instancias.
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 5: POR QUÉ FALLA PROMEDIAR ==================== -->
-    <section class="slide-card" data-title="Por qué falla promediar">
-      <div class="slide-header">
-        <div>
-          <span class="tag-pill bg-rose-100 text-rose-800">4. El Cuello de Botella &bull; ¿Cómo resumir una Bolsa?</span>
-          <h2 class="text-2xl font-black text-slate-900 mt-1">¿Por qué no basta con promediar las zonas o quedarse con el máximo?</h2>
-        </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 5 / 13</span>
-      </div>
-      <div class="slide-body grid grid-cols-1 md:grid-cols-3 gap-5 items-stretch">
-        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
-          <div>
-            <span class="px-2.5 py-1 rounded text-xs font-bold bg-slate-200 text-slate-800">Intento Clásico 1</span>
-            <h3 class="text-lg font-black text-slate-900 mt-2">Promediar todo (Mean Pooling)</h3>
-            <p class="text-sm text-slate-700 mt-2 leading-relaxed">
-              Le da exactamente la misma importancia a todas las regiones de la biopsia.
-            </p>
-          </div>
-          <div class="analogy-box mt-4">
-            <div class="text-xs font-black text-amber-800 uppercase">Vaso de agua + 1 gota roja</div>
-            <p class="text-xs text-slate-800 mt-1 leading-relaxed">
-              Si tienes 99 partes de agua transparente (tejido sano) y 1 gota de tinta roja (tumor pequeño), al mezclar queda casi transparente: <strong>el cáncer se diluye y no se detecta</strong>.
-            </p>
-          </div>
-        </div>
-
-        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
-          <div>
-            <span class="px-2.5 py-1 rounded text-xs font-bold bg-slate-200 text-slate-800">Intento Clásico 2</span>
-            <h3 class="text-lg font-black text-slate-900 mt-2">Mirar solo la más extrema (Max Pooling)</h3>
-            <p class="text-sm text-slate-700 mt-2 leading-relaxed">
-              Se queda únicamente con la región que dio la señal más alta e ignora el 99,9 % restante.
-            </p>
-          </div>
-          <div class="analogy-box mt-4">
-            <div class="text-xs font-black text-amber-800 uppercase">Falsa alarma por una mancha</div>
-            <p class="text-xs text-slate-800 mt-1 leading-relaxed">
-              Una simple burbuja de vidrio, borde doblado o mancha de tinta en el laboratorio engaña al modelo, y el resto del tejido no aporta nada al aprendizaje.
-            </p>
-          </div>
-        </div>
-
-        <div class="p-5 rounded-2xl bg-rose-50 border-2 border-[#DC3239] flex flex-col justify-between">
-          <div>
-            <span class="px-2.5 py-1 rounded text-xs font-bold bg-[#DC3239] text-white">La Solución Moderna</span>
-            <h3 class="text-lg font-black text-slate-900 mt-2">Atención Automática con Filtro</h3>
-            <p class="text-sm text-slate-700 mt-2 leading-relaxed">
-              La propia red aprende a asignarle un <strong>porcentaje de atención</strong> a cada zona: casi 0 % a lo sano y alto peso a las regiones sospechosas.
-            </p>
-          </div>
-          <div class="p-3.5 rounded-xl bg-white border border-rose-200 mt-4">
-            <div class="text-xs font-black text-[#DC3239] uppercase">Doble beneficio clínico</div>
-            <p class="text-xs text-slate-700 mt-1 leading-relaxed">
-              No diluye tumores pequeños <strong>y además dibuja un mapa visual</strong> mostrándole al médico exactamente qué parte miró para decidir.
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="slide-footer">
-        <span>De Operadores Rígidos a Atención Aprendible</span>
+        <span>1. Backbone Intermedio &rarr; 2. Agregador con Atención &rarr; 3. Clasificador Neuronal</span>
         <span>Reuniones 08 Oct y 09 Nov</span>
       </div>
       <div class="speaker-note hidden">
-        Una vez que tenemos nuestra bolsa con muchas zonas adentro, ¿cómo las resumimos en una sola decisión? Si sacamos un promedio simple, pasa lo mismo que al echar una gota de tinta roja en un jarro grande de agua: el tumor se diluye entre tanto tejido sano y pasa desapercibido. Si miramos solo el valor máximo, cualquier mancha de tinta o polvo en el vidrio dispara una falsa alarma. Por eso usamos Atención Automática: la red aprende a darle peso alto a lo sospechoso, cero a lo sano, y nos regala un mapa mostrando dónde miró.
+        Ahora veamos cómo encaja todo dentro de la anatomía de cualquier modelo MIL, que siempre tiene tres partes. Primero, el Backbone o extractor, que es donde nosotros modificamos la arquitectura para quedarnos con las capas intermedias. Segundo, el Agregador, cuya misión es unir todas las instancias de la bolsa en un solo vector de tamaño fijo: ahí un Mean Pooling o promedio no sirve porque diluye el tumor como una gota de tinta en agua, y un Max Pooling tampoco porque se engaña con cualquier mancha. Por eso usamos Atención con Compuerta, que focaliza la información interesante de las capas intermedias y la separa del ruido irrelevante. Y tercero, una pequeña red neuronal Clasificadora que toma ese vector limpio y da el diagnóstico rápido.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 6: GATED ATTENTION + SIMULADOR ==================== -->
-    <section class="slide-card" data-title="Gated Attention (Doble Filtro)">
+    <!-- ==================== SLIDE 9: GATED ATTENTION + SIMULADOR ==================== -->
+    <section class="slide-card" data-title="Atención con Compuerta (Simulador)">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-teal-100 text-teal-800">5. Gated Attention (Ilse et al., 2018) &bull; Simulador en Vivo</span>
-          <h2 class="text-2xl font-black text-slate-900 mt-1">¿Qué es «Gated Attention»? El sistema de los Dos Inspectores</h2>
+          <span class="tag-pill bg-teal-100 text-teal-800">8. Gated Attention (Ilse et al., 2018) &bull; Simulador en Vivo</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">¿Cómo elige lo interesante la «Atención con Compuerta»?</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 6 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 9 / 16</span>
       </div>
       <div class="slide-body grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div class="lg:col-span-6 space-y-3.5">
           <p class="text-sm text-slate-700 leading-relaxed">
-            En nuestra reunión del 9 de noviembre estudiamos por qué una atención simple todavía se confunde con manchas parecidas al tumor. <strong>Gated Attention</strong> agrega una <strong>compuerta de verificación</strong> (como dos inspectores trabajando juntos):
+            En nuestra tercera reunión vimos con peras y manzanas cómo funciona la <strong>atención con compuerta (Gated Attention)</strong> para separar lo relevante de lo irrelevante usando <strong>dos inspectores en paralelo</strong>:
           </p>
 
           <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-            <div class="text-xs font-black text-slate-900 uppercase">Inspector 1: Detector de Sospecha Visual</div>
-            <p class="text-xs text-slate-600 mt-1">Busca cualquier color oscuro o forma llamativa. Detecta el tumor, pero también se asusta con una mancha benigna (ej. una manzana con un golpe leve).</p>
+            <div class="text-xs font-black text-slate-900 uppercase">Inspector 1: Detector de Patrones</div>
+            <p class="text-xs text-slate-600 mt-1">Revisa las características intermedias buscando formas o densidades llamativas. Detecta la patología, pero también podría distraerse con una mancha benigna.</p>
           </div>
 
           <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-200">
-            <div class="text-xs font-black text-[#DC3239] uppercase">Inspector 2: La Compuerta o Guardia (0 % a 100 %)</div>
-            <p class="text-xs text-slate-700 mt-1">Verifica el contexto: si es solo una mancha benigna o inflamación sana, <strong>cierra la llave a 0</strong> y bloquea la falsa alarma. Si confirma patrón maligno, <strong>abre la puerta al 100 %</strong>.</p>
+            <div class="text-xs font-black text-[#DC3239] uppercase">Inspector 2: La Compuerta (Llave de 0 % a 100 %)</div>
+            <p class="text-xs text-slate-700 mt-1">Actúa como filtro selectivo: <strong>cierra el paso (0 %)</strong> a tejido sano, bordes de tinta o inflamación irrelevante, y <strong>abre la compuerta (100 %)</strong> solo a la información verdaderamente diagnóstica.</p>
           </div>
 
           <div class="analogy-box">
             <div class="text-xs font-black text-amber-800 uppercase">Resultado comprobado</div>
             <p class="text-xs text-slate-800 mt-1">
-              Al multiplicar ambos inspectores, las falsas alarmas caen drásticamente (de <strong>31 % a 12 %</strong> en nuestra simulación de reunión) y el foco real concentra casi toda la atención (<strong>68 %</strong>).
+              Las falsas alarmas caen de <strong>31 % a 12 %</strong>, el foco patológico concentra el <strong>68 % de la atención</strong> y el cómputo crece de forma liviana y veloz.
             </p>
           </div>
         </div>
@@ -593,11 +770,11 @@
         <!-- Simulador Interactivo Simple -->
         <div class="lg:col-span-6 p-5 rounded-2xl bg-slate-900 text-white space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="text-xs font-bold uppercase tracking-wider text-teal-300">Prueba Interactiva: Haz clic en un caso</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-teal-300">Simulador Interactivo: Elige un escenario</span>
             <div class="flex gap-1.5">
-              <button onclick="setSimCase('foco')" id="btnCaseFoco" class="px-2.5 py-1 rounded text-xs font-bold bg-[#DC3239] text-white">1. Tumor Pequeño</button>
-              <button onclick="setSimCase('mancha')" id="btnCaseMancha" class="px-2.5 py-1 rounded text-xs font-bold bg-slate-700 text-slate-200">2. Mancha Falsa</button>
-              <button onclick="setSimCase('sano')" id="btnCaseSano" class="px-2.5 py-1 rounded text-xs font-bold bg-slate-700 text-slate-200">3. Todo Sano</button>
+              <button onclick="setSimCase('foco')" id="btnCaseFoco" class="px-2.5 py-1 rounded text-xs font-bold bg-[#DC3239] text-white">1. Foco Patológico</button>
+              <button onclick="setSimCase('mancha')" id="btnCaseMancha" class="px-2.5 py-1 rounded text-xs font-bold bg-slate-700 text-slate-200">2. Mancha Irrelevante</button>
+              <button onclick="setSimCase('sano')" id="btnCaseSano" class="px-2.5 py-1 rounded text-xs font-bold bg-slate-700 text-slate-200">3. Bolsa Sana</button>
             </div>
           </div>
 
@@ -605,116 +782,113 @@
 
           <div class="grid grid-cols-2 gap-3 pt-1">
             <div class="p-3 rounded-xl bg-slate-800 border border-slate-700">
-              <div class="text-[11px] text-slate-400 font-bold uppercase">Qué diría Promedio Simple</div>
+              <div class="text-[11px] text-slate-400 font-bold uppercase">Promedio / Máximo Clásico</div>
               <div id="simMeanOut" class="text-sm font-black text-amber-300 mt-1">Se confunde (señal diluida)</div>
             </div>
             <div class="p-3 rounded-xl bg-slate-800 border border-teal-500/40">
-              <div class="text-[11px] text-teal-300 font-bold uppercase">Qué hace Doble Filtro (Gated)</div>
+              <div class="text-[11px] text-teal-300 font-bold uppercase">Atención con Compuerta</div>
               <div id="simGatedOut" class="text-sm font-black text-white mt-1">Enfoca el tumor (68 % atención)</div>
             </div>
           </div>
         </div>
       </div>
       <div class="slide-footer">
-        <span>Gated Attention &bull; Intuición «Peras y Manzanas»</span>
+        <span>Gated Attention &bull; Selección de información relevante + Interpretabilidad</span>
         <span>Reunión 09 Nov (Ilse et al., ICML 2018)</span>
       </div>
       <div class="speaker-note hidden">
-        Ahora, ¿qué es el famoso Gated Attention que revisamos en la tercera reunión? Piensen en dos inspectores revisando cada zona. El primer inspector busca cualquier mancha oscura sospechosa, pero a veces exagera ante un simple golpe o inflamación sana. Entonces entra el segundo inspector, la compuerta o Gate, que actúa como una llave de paso: si ve que es ruido sano, cierra la llave a cero y apaga la falsa alarma; si confirma tejido anormal, abre la llave. Acá a la derecha podemos cambiar entre un tumor pequeño, una mancha falsa y tejido sano para ver cómo el doble filtro no cae en falsas alarmas.
+        Aquí vemos en acción la atención con compuerta que estudiamos en nuestra tercera reunión. Funciona como dos inspectores revisando las características intermedias: el primero detecta cualquier rasgo intenso y el segundo —la compuerta— actúa como una llave de paso que bloquea la información irrelevante, como manchas de laboratorio o tejido normal, dejando pasar solo el foco patológico real. A la derecha pueden probar los tres botones para ver cómo separa el ruido y arma el mapa de interpretabilidad.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 7: NUESTRA PROPUESTA ==================== -->
-    <section class="slide-card" data-title="Nuestra Propuesta en 1 Pasada">
+    <!-- ==================== SLIDE 10: FLUJO COMPLETO DE LA PROPUESTA ==================== -->
+    <section class="slide-card" data-title="Flujo Completo en 4 Pasos">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-rose-100 text-rose-800">6. El Corazón del Póster &bull; Nuestra Propuesta</span>
-          <h2 class="text-2xl font-black text-slate-900 mt-1">Características intermedias en una sola pasada (en vez de cortar píxeles)</h2>
+          <span class="tag-pill bg-rose-100 text-rose-800">9. Síntesis Metodológica &bull; Figura Central del Póster</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Nuestra propuesta completa de principio a fin en 4 pasos</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 7 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 10 / 16</span>
       </div>
       <div class="slide-body space-y-4">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div class="p-4 rounded-xl bg-slate-100 border border-slate-300">
-            <div class="text-xs font-black uppercase text-slate-600">Camino Tradicional (Lento y Aislado)</div>
-            <p class="text-sm text-slate-800 mt-1 leading-relaxed">
-              Corta la foto en <strong>miles de cuadritos de píxeles</strong> y pasa cada cuadrito por separado hasta el final de una red gigante. Es muy lento y cada recorte pierde de vista lo que tiene alrededor.
-            </p>
-          </div>
-          <div class="p-4 rounded-xl bg-rose-50 border-2 border-[#DC3239]">
-            <div class="text-xs font-black uppercase text-[#DC3239]">Nuestra Propuesta (Rápida y con Contexto)</div>
-            <p class="text-sm text-slate-900 mt-1 leading-relaxed">
-              Pasamos la biopsia <strong>una sola vez</strong> hasta las <strong>primeras capas (intermedias)</strong> de una red ya entrenada. Esas capas captan texturas celulares y <strong>conservan información vecinal (contextual)</strong> para armar la bolsa de inmediato.
-            </p>
-          </div>
+        <div class="flex flex-col items-center bg-slate-50 rounded-2xl border border-slate-200 p-4">
+          <img src="../poster/latex/assets/fig3_metodo.png" alt="Figura 3 del Póster: Propuesta en 4 pasos" onclick="openLightbox(this.src, this.alt)" class="zoomable max-h-[270px] w-auto rounded-lg" />
         </div>
 
-        <div class="flex flex-col items-center bg-slate-50 rounded-2xl border border-slate-200 p-3">
-          <img src="../poster/latex/assets/fig3_metodo.png" alt="Figura 3 del Póster: Propuesta en 4 pasos" onclick="openLightbox(this.src, this.alt)" class="zoomable max-h-[250px] w-auto rounded-lg" />
-        </div>
-
-        <div class="analogy-box">
-          <div class="text-xs font-black uppercase text-amber-800">¿Por qué bastan las primeras capas sin llegar hasta el final de la red?</div>
-          <p class="text-sm text-slate-800 mt-1 leading-relaxed">
-            Las redes famosas se entrenaron con fotos de perros, autos y casas: sus últimas capas buscan hocicos o ruedas, pero sus <strong>primeras capas detectan bordes, manchas, granos y texturas finas</strong>, que es justo de lo que están hechos los tejidos al microscopio. Como demostró el Prof. Zambrano (2022), cortar la red temprano ahorra ~<strong>60 % de tiempo</strong> sin necesidad de reentrenarla.
-          </p>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-3.5 text-xs">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-black text-slate-900 text-sm">Paso 1: Biopsia Entera</div>
+            <p class="text-slate-600 mt-1">Entra la muestra con su única etiqueta débil de paciente, sin cortar miles de archivos en disco.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-rose-50 border border-rose-200">
+            <div class="font-black text-[#DC3239] text-sm">Paso 2: Backbone Intermedio</div>
+            <p class="text-slate-700 mt-1">Una sola pasada hasta ~33 % de la red extrae el mapa con contexto vecinal ahorrando ~60 % de cálculo.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200">
+            <div class="font-black text-amber-900 text-sm">Paso 3: Agregador Gated</div>
+            <p class="text-slate-700 mt-1">La atención con compuerta pondera las sub-regiones interesantes en un solo vector fijo.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-teal-50 border border-teal-200">
+            <div class="font-black text-teal-900 text-sm">Paso 4: Clasificador + Mapa</div>
+            <p class="text-slate-700 mt-1">Entrega el diagnóstico de la bolsa junto al mapa de calor interpretable para el patólogo.</p>
+          </div>
         </div>
       </div>
       <div class="slide-footer">
-        <span>Características Intermedias + Atención Automática</span>
-        <span>Núcleo Metodológico de la Tesis</span>
+        <span>Figura 3 del Póster Oficial A1</span>
+        <span>Rápido, contextual e interpretable</span>
       </div>
       <div class="speaker-note hidden">
-        Y aquí llegamos al corazón de nuestra propuesta y a la frase destacada del póster: ¿por qué usamos características intermedias en lugar de píxeles? Normalmente, la gente recorta mil cuadraditos y hace mil viajes completos por una red neuronal. Nosotros pasamos la imagen entera una sola vez y nos detenemos en las capas iniciales o intermedias. ¿Por qué ahí? Porque las primeras capas de una red son expertas en texturas, bordes y formas celulares, además ya miraron a sus vecinos así que tienen contexto, y nos ahorramos más de la mitad del cálculo pesado. Con ese mapa intermedio formamos la bolsa y aplicamos el filtro de atención.
+        En esta figura de nuestro póster queda resumido todo el flujo en cuatro pasos muy limpios: entra la biopsia con etiqueta débil, el backbone truncado extrae características intermedias con contexto en una sola pasada, el agregador con compuerta filtra lo relevante en un vector fijo, y el clasificador entrega tanto la predicción como el mapa de calor interpretable.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 8: PAPERS CLAVE ==================== -->
+    <!-- ==================== SLIDE 11: PAPERS CLAVE ==================== -->
     <section class="slide-card" data-title="Papers Clave Estudiados">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-indigo-100 text-indigo-800">7. Respaldo Científico &bull; Literatura</span>
+          <span class="tag-pill bg-indigo-100 text-indigo-800">10. Respaldo Científico &bull; Literatura</span>
           <h2 class="text-2xl font-black text-slate-900 mt-1">Los 6 Artículos Clave que Conecta Nuestro Trabajo</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 8 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 11 / 16</span>
       </div>
       <div class="slide-body grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
             <span class="text-[11px] font-bold text-indigo-700 uppercase">1. Origen de las Bolsas</span>
             <div class="font-black text-slate-900 text-sm mt-0.5">Dietterich et al. (1997)</div>
-            <p class="text-xs text-slate-600 mt-1">Inventó el concepto de bolsas e instancias para predecir si una molécula sirve como fármaco.</p>
+            <p class="text-xs text-slate-600 mt-1">Formuló el paradigma MIL de bolsas e instancias para moléculas farmacológicas.</p>
           </div>
           <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="text-[11px] font-bold text-rose-700 uppercase">2. Base de Mama y Recortes</span>
+            <span class="text-[11px] font-bold text-rose-700 uppercase">2. Tejidos y Parches Locales</span>
             <div class="font-black text-slate-900 text-sm mt-0.5">Spanhol (2016) &amp; Sudharshan (2019)</div>
-            <p class="text-xs text-slate-600 mt-1">Publicaron BreaKHis y aplicaron MIL cortando hasta 1.000 parches por biopsia (nuestro punto a superar en eficiencia).</p>
+            <p class="text-xs text-slate-600 mt-1">Evaluaron MIL clásico cortando hasta 1.000 recortes de píxeles por biopsia (nuestro baseline).</p>
           </div>
           <div class="p-3.5 rounded-xl bg-teal-50/70 border border-teal-200">
-            <span class="text-[11px] font-bold text-teal-800 uppercase">3. Doble Filtro de Atención</span>
+            <span class="text-[11px] font-bold text-teal-800 uppercase">3. Atención con Compuerta</span>
             <div class="font-black text-slate-900 text-sm mt-0.5">Ilse, Tomczak &amp; Welling (2018)</div>
-            <p class="text-xs text-slate-700 mt-1">Crearon <em>Gated Attention</em>: permite enfocar el tumor y dibujar mapas de calor sin gastar memoria cuadrática.</p>
+            <p class="text-xs text-slate-700 mt-1">Crearon <em>Gated Attention</em>: focaliza instancias clave e ilumina mapas de calor en costo lineal.</p>
           </div>
           <div class="p-3.5 rounded-xl bg-rose-50 border-2 border-[#DC3239]">
-            <span class="text-[11px] font-bold text-[#DC3239] uppercase">4. Capas Iniciales Rápidas</span>
+            <span class="text-[11px] font-bold text-[#DC3239] uppercase">4. Características Intermedias</span>
             <div class="font-black text-slate-900 text-sm mt-0.5">Zambrano et al. (IEEE Access, 2022)</div>
-            <p class="text-xs text-slate-700 mt-1">Demostró que usar solo el primer tercio de una red captura texturas ricas sin reentrenar y ahorra ~60 % de tiempo.</p>
+            <p class="text-xs text-slate-700 mt-1">Demostró que el primer tercio de una red preentrenada extrae rica información ahorrando ~60 % de cómputo.</p>
           </div>
           <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-            <span class="text-[11px] font-bold text-slate-700 uppercase">5. Sistemas Clínicos Gigantes</span>
+            <span class="text-[11px] font-bold text-slate-700 uppercase">5. Sistemas en Lámina Entera</span>
             <div class="font-black text-slate-900 text-sm mt-0.5">Lu CLAM &amp; Shao TransMIL (2021)</div>
-            <p class="text-xs text-slate-600 mt-1">Llevaron la atención a láminas enteras de hospital, pero siguen requiriendo extracción pesada por parches.</p>
+            <p class="text-xs text-slate-600 mt-1">Escalan atención a láminas gigantes, pero mantienen extracción pesada parche por parche.</p>
           </div>
           <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200">
-            <span class="text-[11px] font-bold text-amber-800 uppercase">6. ¿Mira donde debe mirar?</span>
+            <span class="text-[11px] font-bold text-amber-800 uppercase">6. Fidelidad Interpretable</span>
             <div class="font-black text-slate-900 text-sm mt-0.5">Keshvarikhojasteh et al. (2025)</div>
-            <p class="text-xs text-slate-700 mt-1">Advierte que algunos modelos aciertan mirando el lugar equivocado; por eso validaremos también el mapa visual.</p>
+            <p class="text-xs text-slate-700 mt-1">Advierte verificar que la atención mire realmente la patología y no acierte por artefactos del fondo.</p>
           </div>
         </div>
 
         <div class="lg:col-span-5 flex flex-col items-center">
           <img src="../poster/latex/assets/fig2_estado_arte.png" alt="Figura 2 del Póster: Estado del Arte y Vacío" onclick="openLightbox(this.src, this.alt)" class="zoomable w-full rounded-xl border border-slate-200 shadow-md" />
-          <p class="text-xs text-slate-500 mt-2 text-center">Figura 2 del póster: unimos la rapidez de Zambrano (2022) con la ubicación tumoral de Ilse (2018).</p>
+          <p class="text-xs text-slate-500 mt-2 text-center">Figura 2 del póster: unimos la extracción intermedia veloz (Zambrano, 2022) con la atención con compuerta (Ilse, 2018).</p>
         </div>
       </div>
       <div class="slide-footer">
@@ -722,51 +896,51 @@
         <span>Estado del Arte Integrado</span>
       </div>
       <div class="speaker-note hidden">
-        Todo lo que proponemos une dos mundos que en la literatura caminaban separados. Por un lado están Dietterich, Sudharshan, Ilse y CLAM, que desarrollaron las bolsas y el filtro de atención para ubicar tumores, pero siempre cortando miles de parches pesados. Por otro lado está el trabajo del profesor Zambrano en 2022, que demostró que las capas iniciales de una red ya capturan micro-texturas sin reentrenar y ahorrando sesenta por ciento del tiempo. Nuestro aporte en el mapa de la derecha es justamente cruzar ambos mundos: una sola pasada temprana más atención.
+        En la literatura conectamos seis trabajos clave: desde Dietterich con las bolsas e Ilse con la atención con compuerta, hasta la línea del profesor Zambrano en 2022 sobre riqueza de capas intermedias sin reentrenar. Como muestra el gráfico de la derecha, nadie había unido esa extracción intermedia de una pasada con atención con compuerta en histopatología, y ese es exactamente nuestro espacio de contribución.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 9: LAS 5 BASES DE DATOS ==================== -->
+    <!-- ==================== SLIDE 12: LAS 5 BASES DE DATOS ==================== -->
     <section class="slide-card" data-title="Las 5 Bases de Datos Médicas">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-teal-100 text-teal-800">8. Datos Reales &bull; 31,4 GB Preparados</span>
+          <span class="tag-pill bg-teal-100 text-teal-800">11. Datos Reales &bull; 31,4 GB Preparados</span>
           <h2 class="text-2xl font-black text-slate-900 mt-1">¿Con qué muestras reales probaremos? Las 5 Bases Estudiadas</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 9 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 12 / 16</span>
       </div>
       <div class="slide-body grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
         <div class="lg:col-span-6 space-y-3">
           <img src="../poster/latex/assets/fig4_avance.png" alt="Figura 4 del Póster: Cinco Bases Médicas Estudiadas" onclick="openLightbox(this.src, this.alt)" class="zoomable w-full rounded-xl border border-slate-200 shadow-sm p-2 bg-white" />
 
           <div class="udp-callout">
-            <div class="text-xs font-black uppercase text-rose-800">Cuidado clave que corregimos: Cero mezcla de pacientes</div>
+            <div class="text-xs font-black uppercase text-rose-800">Rigor experimental: Cero mezcla de pacientes</div>
             <p class="text-xs text-slate-800 mt-1 leading-relaxed">
-              Si metes fotos de un mismo paciente tanto en el estudio como en el examen final, la IA hace «memoria fotográfica» de la persona en vez de aprender la enfermedad. En cáncer de mama identificamos exactamente a los <strong>81 pacientes únicos</strong> (incluyendo un caso con dos subtipos distintos) para garantizar pruebas 100 % honestas.
+              Dos muestras del mismo paciente comparten tinte y biología. Auditamos e identificamos exactamente a los <strong>81 pacientes únicos</strong> en BreaKHis para que ningún paciente aparezca a la vez en entrenamiento y prueba.
             </p>
           </div>
         </div>
 
         <div class="lg:col-span-6 space-y-2.5 text-xs">
           <div class="p-3 rounded-xl bg-rose-50 border-l-4 border-[#DC3239]">
-            <div class="font-black text-slate-900 text-sm">1. BreaKHis (Cáncer de Mama &mdash; 7.909 muestras)</div>
-            <p class="text-slate-700 mt-0.5">Imágenes medianas (700&times;460 px) en 4 niveles de zoom. Ideal para probar primero nuestra pasada única.</p>
+            <div class="font-black text-slate-900 text-sm">1. BreaKHis (Mama &mdash; 7.909 muestras, 81 pacientes)</div>
+            <p class="text-slate-700 mt-0.5">Muestras medianas (700&times;460 px) en 4 aumentos. Punto de partida ideal para la pasada única.</p>
           </div>
           <div class="p-3 rounded-xl bg-slate-50 border-l-4 border-teal-600">
             <div class="font-black text-slate-900 text-sm">2. PatchCamelyon / PCam (Ganglio &mdash; 32.768 muestras)</div>
-            <p class="text-slate-700 mt-0.5">Recortes pequeños balanceados mitad sanos y mitad tumorales para pruebas rápidas a mayor escala.</p>
+            <p class="text-slate-700 mt-0.5">Balance perfecto 50 % / 50 % para validar rapidez y selección de canales.</p>
           </div>
           <div class="p-3 rounded-xl bg-slate-50 border-l-4 border-indigo-600">
-            <div class="font-black text-slate-900 text-sm">3. NCT-CRC (Cáncer de Colon &mdash; 107.180 muestras)</div>
-            <p class="text-slate-700 mt-0.5">9 tipos distintos de tejido (músculo, grasa, linfocitos, tumor) que muestran cómo cambia el color entre laboratorios.</p>
+            <div class="font-black text-slate-900 text-sm">3. NCT-CRC (Colon &mdash; 107.180 muestras, 9 tejidos)</div>
+            <p class="text-slate-700 mt-0.5">Permite estudiar múltiples tejidos y cambios de coloración entre laboratorios.</p>
           </div>
           <div class="p-3 rounded-xl bg-slate-50 border-l-4 border-amber-500">
-            <div class="font-black text-slate-900 text-sm">4. MHIST (Pólipos de Colon &mdash; 3.152 muestras)</div>
-            <p class="text-slate-700 mt-0.5">Anotada por <strong>7 patólogos distintos</strong>: permite ver cómo se comporta el modelo en casos difíciles donde ni los médicos coinciden.</p>
+            <div class="font-black text-slate-900 text-sm">4. MHIST (Pólipos &mdash; 3.152 muestras, 7 patólogos)</div>
+            <p class="text-slate-700 mt-0.5">Refleja directamente la <strong>falta de consenso entre profesionales</strong> en casos fronterizos.</p>
           </div>
           <div class="p-3 rounded-xl bg-slate-50 border-l-4 border-slate-800">
             <div class="font-black text-slate-900 text-sm">5. CAMELYON16 (Lámina Completa &mdash; 399 biopsias / 3,2 M zonas)</div>
-            <p class="text-slate-700 mt-0.5">El desafío mayor de hospital: incluye <strong>25.235 máscaras reales</strong> para comprobar si nuestro mapa de calor apunta justo al tumor.</p>
+            <p class="text-slate-700 mt-0.5">Incluye <strong>25.235 máscaras reales</strong> para validar la interpretabilidad del mapa de atención.</p>
           </div>
         </div>
       </div>
@@ -775,18 +949,18 @@
         <span>Reunión 20 Nov &bull; 7 Notebooks Ejecutados</span>
       </div>
       <div class="speaker-note hidden">
-        En nuestra cuarta reunión revisamos y limpiamos cinco bases de datos médicas reales que suman más de treinta y un gigabytes, pensadas como una escalera de dificultad. Partimos con muestras manejables como BreaKHis en mama y PCam en ganglio, pasamos por colon con cambios de color entre hospitales y casos difíciles evaluados por siete patólogos en MHIST, hasta llegar a CAMELYON16 con láminas gigantes y máscaras dibujadas para verificar que el modelo apunte de verdad al tumor. Además corregimos un detalle vital: separar estrictamente a los ochenta y un pacientes para nunca mezclar fotos de la misma persona entre entrenamiento y prueba.
+        Para poner a prueba todo esto preparamos y auditamos cinco bases médicas reales que suman más de treinta y un gigabytes. Van desde muestras manejables como BreaKHis y PCam, pasando por colon en NCT-CRC y el desacuerdo real entre siete patólogos en MHIST, hasta láminas hospitalarias gigantes con veinticinco mil máscaras de validación en CAMELYON16.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 10: GALERÍA VISUAL 1 ==================== -->
+    <!-- ==================== SLIDE 13: GALERÍA VISUAL 1 ==================== -->
     <section class="slide-card" data-title="Muestras Reales: Mama y Ganglio">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-rose-100 text-rose-800">9. Mirando los Tejidos Reales (Parte 1)</span>
-          <h2 class="text-2xl font-black text-slate-900 mt-1">Cómo se ven las biopsias reales: BreaKHis (Mama) y PCam (Ganglio)</h2>
+          <span class="tag-pill bg-rose-100 text-rose-800">12. Mirando los Tejidos Reales (Parte 1)</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Complejidad real de los tejidos: BreaKHis (Mama) y PCam (Ganglio)</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 10 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 13 / 16</span>
       </div>
       <div class="slide-body grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col items-center">
@@ -796,18 +970,18 @@
           </div>
           <img src="../figures/01_BreaKHis/breakhis_distribucion_clases.png" alt="Distribución real BreaKHis" onclick="openLightbox(this.src, this.alt)" class="zoomable max-h-[340px] w-auto rounded-lg border border-slate-200 bg-white" />
           <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">
-            Hay aproximadamente el doble de muestras malignas (68,6 %) que benignas (31,4 %). Como miden 700&times;460 píxeles, caben enteras en <strong>una sola pasada</strong> por la red.
+            Desbalance clínico típico (68,6 % malignas vs. 31,4 % benignas) en imágenes que entran completas en <strong>una sola pasada</strong>.
           </p>
         </div>
 
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col items-center">
           <div class="w-full flex justify-between items-center mb-2">
-            <span class="font-black text-sm text-slate-900">PatchCamelyon: la ventana central de detección</span>
+            <span class="font-black text-sm text-slate-900">PatchCamelyon: por qué importa el contexto vecinal</span>
             <span class="text-xs px-2 py-0.5 rounded bg-teal-100 text-teal-800 font-bold">50 % / 50 %</span>
           </div>
           <img src="../figures/02_PCam/pcam_muestras_reales.png" alt="Muestras reales PatchCamelyon" onclick="openLightbox(this.src, this.alt)" class="zoomable max-h-[340px] w-auto rounded-lg border border-slate-200 bg-white" />
           <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">
-            Los núcleos tumorales absorben más tinte morado oscuro, mientras que el borde alrededor entrega el <strong>contexto vecinal</strong> que nuestras capas intermedias aprovechan.
+            Aquí se aprecia por qué no es como ver perros o gatos: sutiles cambios de densidad nuclear y entorno distinguen la metástasis.
           </p>
         </div>
       </div>
@@ -816,94 +990,94 @@
         <span>Clic sobre cualquier gráfico para hacer zoom</span>
       </div>
       <div class="speaker-note hidden">
-        Aquí pueden ver cómo lucen realmente las imágenes con las que trabajamos. A la izquierda está BreaKHis, con muestras de mama en distintos acercamientos de microscopio que entran completas en una sola pasada. Y a la derecha está PatchCamelyon en ganglio linfático, donde se nota visualmente cómo el tejido tumoral cambia la textura y densidad de los núcleos morados respecto al borde que lo rodea.
+        Al mirar las muestras reales se entiende de inmediato lo que decíamos al inicio: a diferencia de perros y gatos, acá son variaciones sutiles de arquitectura celular y núcleos morados donde el contexto alrededor de cada zona resulta clave.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 11: GALERÍA VISUAL 2 ==================== -->
-    <section class="slide-card" data-title="Colon, Patólogos y Láminas WSI">
+    <!-- ==================== SLIDE 14: GALERÍA VISUAL 2 ==================== -->
+    <section class="slide-card" data-title="Consenso Médico y Máscaras Reales">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-indigo-100 text-indigo-800">10. Mirando los Tejidos Reales (Parte 2)</span>
-          <h2 class="text-2xl font-black text-slate-900 mt-1">Variación de color, criterio médico y máscaras del tumor real</h2>
+          <span class="tag-pill bg-indigo-100 text-indigo-800">13. Mirando los Tejidos Reales (Parte 2)</span>
+          <h2 class="text-2xl font-black text-slate-900 mt-1">Cambio de tinte, falta de consenso entre expertos y validación visual</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 11 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 14 / 16</span>
       </div>
       <div class="slide-body grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
           <div>
             <span class="text-xs font-bold text-indigo-700 uppercase">NCT-CRC (Colon)</span>
-            <h3 class="font-black text-slate-900 text-sm mt-0.5">9 tejidos distintos y cambio de tinte</h3>
+            <h3 class="font-black text-slate-900 text-sm mt-0.5">9 tejidos y variación de color</h3>
             <img src="../figures/03_NCT_CRC/nct_muestras_por_clase.png" alt="9 clases de tejido en NCT-CRC" onclick="openLightbox(this.src, this.alt)" class="zoomable w-full max-h-[240px] object-contain rounded-lg border border-slate-200 bg-white mt-2" />
           </div>
           <p class="text-xs text-slate-600 mt-2">
-            Nos enseña por qué preguntamos en el póster si conviene <strong>estandarizar el color</strong> entre hospitales distintos.
+            Muestra las múltiples características propias del tejido (glándulas, músculo, linfocitos, estroma) y el cambio de tinción.
           </p>
         </div>
 
-        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+        <div class="p-4 rounded-2xl bg-amber-50/60 border-2 border-amber-300 flex flex-col justify-between">
           <div>
-            <span class="text-xs font-bold text-amber-700 uppercase">MHIST (7 Médicos)</span>
-            <h3 class="font-black text-slate-900 text-sm mt-0.5">Cuando el diagnóstico es difícil</h3>
+            <span class="text-xs font-bold text-amber-800 uppercase">MHIST (7 Patólogos)</span>
+            <h3 class="font-black text-slate-900 text-sm mt-0.5">Evidencia real de falta de consenso</h3>
             <img src="../figures/04_MHIST/mhist_distribucion.png" alt="Consenso de 7 patólogos en MHIST" onclick="openLightbox(this.src, this.alt)" class="zoomable w-full max-h-[240px] object-contain rounded-lg border border-slate-200 bg-white mt-2" />
           </div>
-          <p class="text-xs text-slate-600 mt-2">
-            Hay pólipos claros (7 de 7 médicos de acuerdo) y casos fronterizos (4 contra 3), ideales para medir incertidumbre.
+          <p class="text-xs text-slate-700 mt-2">
+            En cientos de pólipos los 7 especialistas votaron 4 contra 3 o 5 contra 2, confirmando cuán exigente es clasificar tejidos.
           </p>
         </div>
 
         <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
           <div>
             <span class="text-xs font-bold text-[#DC3239] uppercase">CAMELYON16 (WSI)</span>
-            <h3 class="font-black text-slate-900 text-sm mt-0.5">Máscaras para validar dónde miró la IA</h3>
+            <h3 class="font-black text-slate-900 text-sm mt-0.5">Máscaras para medir interpretabilidad</h3>
             <img src="../figures/05_CAMELYON16/camelyon16_patches_muestras.png" alt="Muestras CAMELYON16 con máscara real" onclick="openLightbox(this.src, this.alt)" class="zoomable w-full max-h-[240px] object-contain rounded-lg border border-slate-200 bg-white mt-2" />
           </div>
           <p class="text-xs text-slate-600 mt-2">
-            Con estas 25.235 máscaras comprobamos en el examen final que el mapa de atención ilumine el tumor verdadero.
+            Usadas solo en evaluación final para comprobar que la atención ilumine exactamente la zona enferma.
           </p>
         </div>
       </div>
       <div class="slide-footer">
         <span>Gráficos generados por nuestros Notebooks Auditados 03, 04 y 05</span>
-        <span>Validación integral de robustez e interpretabilidad</span>
+        <span>Validación integral de robustez, consenso e interpretabilidad</span>
       </div>
       <div class="speaker-note hidden">
-        Estas otras tres bases nos permiten responder preguntas muy interesantes del mundo real: en NCT-CRC vemos que cada hospital tiñe con tonos rosados o morados ligeramente distintos; en MHIST sabemos cuántos de los siete médicos estuvieron de acuerdo en cada caso; y en CAMELYON16 contamos con el dibujo exacto de la lesión para comprobar al final que nuestro filtro de atención realmente ilumine la zona enferma y no acierte por casualidad.
+        Fíjense especialmente en la gráfica del centro, MHIST: ahí vemos con datos reales que cuando un tejido es fronterizo, siete patólogos expertos pueden quedar divididos cuatro contra tres. Y a la derecha en CAMELYON16 tenemos las máscaras exactas que usaremos al final para evaluar objetivamente nuestra interpretabilidad.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 12: RESUMEN DE REUNIONES ==================== -->
+    <!-- ==================== SLIDE 15: RESUMEN DE REUNIONES ==================== -->
     <section class="slide-card" data-title="Resumen de las 4 Reuniones">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-amber-100 text-amber-800">11. El Camino Recorrido en Seminario I</span>
+          <span class="tag-pill bg-amber-100 text-amber-800">14. El Camino Recorrido en Seminario I</span>
           <h2 class="text-2xl font-black text-slate-900 mt-1">Cómo se conectan todas nuestras reuniones hasta llegar hoy al Póster</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 12 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 15 / 16</span>
       </div>
       <div class="slide-body flex flex-col justify-center space-y-5">
         <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
           <div class="p-4 rounded-2xl bg-rose-50 border border-rose-200 space-y-2">
             <span class="text-xs font-black text-[#DC3239] uppercase">Reunión 1 &bull; 25 Septiembre</span>
-            <h3 class="text-base font-black text-slate-900">La Hipótesis Inicial</h3>
+            <h3 class="text-base font-black text-slate-900">Características Intermedias</h3>
             <p class="text-xs text-slate-700 leading-relaxed">
-              Planteamos reemplazar miles de recortes de píxeles por <strong>capas intermedias en una sola pasada</strong> sin reentrenar la red base, definiendo el protocolo sin fuga de pacientes.
+              Planteamos formar bolsas desde <strong>capas intermedias con contexto</strong> en 1 sola pasada sin reentrenar el backbone.
             </p>
           </div>
 
           <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 space-y-2">
             <span class="text-xs font-black text-indigo-700 uppercase">Reunión 2 &bull; 08 Octubre</span>
-            <h3 class="text-base font-black text-slate-900">Supervisión Débil y Memoria</h3>
+            <h3 class="text-base font-black text-slate-900">Bolsas MIL y Memoria</h3>
             <p class="text-xs text-slate-700 leading-relaxed">
-              Formalizamos el problema de las <strong>bolsas MIL</strong>, por qué el promedio diluye tumores chicos y cómo cortar miles de parches supera el límite de <strong>24 GB de GPU</strong>.
+              Analizamos las 3 partes de MIL, por qué fallan Mean/Max Pooling y el cuello de botella de <strong>24 GB de GPU</strong>.
             </p>
           </div>
 
           <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 space-y-2">
             <span class="text-xs font-black text-amber-800 uppercase">Reunión 3 &bull; 09 Noviembre</span>
-            <h3 class="text-base font-black text-slate-900">El Doble Filtro Gated</h3>
+            <h3 class="text-base font-black text-slate-900">Atención con Compuerta</h3>
             <p class="text-xs text-slate-700 leading-relaxed">
-              Analizamos a fondo <strong>Gated Attention</strong> con el ejemplo de las peras y manzanas, comprobando cómo su compuerta apaga falsas alarmas y genera mapas de calor.
+              Desglosamos <strong>Gated Attention</strong> para focalizar la información interesante de las capas intermedias y ganar interpretabilidad.
             </p>
           </div>
 
@@ -911,7 +1085,7 @@
             <span class="text-xs font-black text-teal-800 uppercase">Reunión 4 &bull; 20 Noviembre</span>
             <h3 class="text-base font-black text-slate-900">Auditoría de 5 Bases</h3>
             <p class="text-xs text-slate-700 leading-relaxed">
-              Auditamos y dejamos listos <strong>31,4 GB</strong> en 7 notebooks reproducibles, rescatando los 81 pacientes reales en mama y 25.235 máscaras de validación.
+              Estructuramos <strong>31,4 GB</strong> en 7 notebooks reproducibles, garantizando 81 pacientes sin fuga y 25.235 máscaras.
             </p>
           </div>
         </div>
@@ -920,7 +1094,7 @@
           <div>
             <div class="text-xs font-bold uppercase text-rose-300">Síntesis del Semestre</div>
             <p class="text-sm text-slate-200 mt-0.5">
-              Tenemos <strong>el problema claro</strong>, <strong>la arquitectura definida</strong> y <strong>las cinco bases médicas limpias y verificadas</strong> para pasar directo a entrenar en Seminario II.
+              Tenemos la <strong>problemática clara</strong>, las <strong>3 piezas arquitectónicas diseñadas</strong> y las <strong>5 cohortes listas</strong> para Seminario II.
             </p>
           </div>
           <button onclick="togglePitch()" class="px-4 py-2 rounded-xl bg-[#DC3239] hover:bg-rose-600 text-white text-xs font-black shrink-0">
@@ -933,18 +1107,18 @@
         <span>Seminario de Investigación I</span>
       </div>
       <div class="speaker-note hidden">
-        Esta lámina resume cómo cada reunión del semestre armó una pieza del rompecabezas: en septiembre nació la idea de extraer características intermedias en una pasada; en octubre demostramos el problema de dilución y memoria en MIL; en noviembre profundizamos en cómo el doble filtro Gated Attention elimina falsos positivos; y a fines de noviembre dejamos auditadas y listas las cinco bases de datos médicas para empezar de inmediato la experimentación.
+        Así cerramos un recorrido súper coherente de cuatro reuniones: partimos con la idea de usar características intermedias con contexto, estudiamos las bolsas MIL y sus tres componentes, incorporamos la atención con compuerta para filtrar el ruido y dejamos listas las cinco bases médicas reales.
       </div>
     </section>
 
-    <!-- ==================== SLIDE 13: PLAN Y PREGUNTAS ==================== -->
+    <!-- ==================== SLIDE 16: PLAN Y PREGUNTAS ==================== -->
     <section class="slide-card" data-title="Plan a Seminario II y Cierre">
       <div class="slide-header">
         <div>
-          <span class="tag-pill bg-rose-100 text-rose-800">12. Próximos Pasos &bull; Seminario II y Tesis (2027)</span>
+          <span class="tag-pill bg-rose-100 text-rose-800">15. Próximos Pasos &bull; Seminario II y Tesis (2027)</span>
           <h2 class="text-2xl font-black text-slate-900 mt-1">Qué tendremos listo en Seminario II y qué retroalimentación buscamos hoy</h2>
         </div>
-        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 13 / 13</span>
+        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700">Slide 16 / 16</span>
       </div>
       <div class="slide-body space-y-5">
         <div class="p-3 rounded-2xl bg-slate-50 border border-slate-200">
@@ -955,17 +1129,17 @@
           <div class="md:col-span-7 p-5 rounded-2xl bg-slate-900 text-white space-y-3">
             <div class="text-xs font-black uppercase tracking-wider text-rose-300">Las 2 Preguntas Abiertas de Nuestro Póster</div>
             <div class="p-3 rounded-xl bg-slate-800 border border-slate-700 text-sm">
-              <strong class="text-rose-300">1. Color entre hospitales:</strong> ¿Conviene estandarizar el color de las biopsias antes de analizarlas con la red, o dejar que las capas iniciales absorban esa variación?
+              <strong class="text-rose-300">1. Color entre hospitales:</strong> ¿Conviene estandarizar el color de las biopsias antes de analizarlas con la red, o dejar que las capas intermedias absorban esa variación?
             </div>
             <div class="p-3 rounded-xl bg-slate-800 border border-slate-700 text-sm">
-              <strong class="text-amber-300">2. Criterio práctico en clínica:</strong> ¿Qué equilibrio entre precisión médica y ahorro de memoria/tiempo resulta más valioso demostrar primero?
+              <strong class="text-amber-300">2. Criterio práctico en clínica:</strong> ¿Qué equilibrio entre precisión médica y ahorro de memoria/velocidad resulta más valioso demostrar primero?
             </div>
           </div>
 
           <div class="md:col-span-5 p-5 rounded-2xl bg-rose-50 border-2 border-[#DC3239] space-y-2.5 text-center">
             <div class="text-xs font-black uppercase text-[#DC3239]">Meta concreta al cerrar Seminario II (Julio 2027)</div>
             <p class="text-base font-black text-slate-900 leading-snug">
-              Tener nuestro modelo de una pasada + atención entrenado y medido frente al método tradicional por recortes en muestras reales.
+              Tener nuestro modelo de capas intermedias + atención con compuerta entrenado y medido frente al método por recortes en muestras reales.
             </p>
             <div class="pt-2 flex justify-center gap-2 text-xs">
               <a href="../poster/Poster_Lucas_Vicuna_MCI_2026_A1.pdf" target="_blank" class="px-3.5 py-2 rounded-lg bg-[#DC3239] hover:bg-rose-700 text-white font-bold">Abrir Póster A1</a>
@@ -979,7 +1153,7 @@
         <span>Lucas Vicuña Fuenzalida &bull; Dr. Jorge E. Zambrano Ibujés</span>
       </div>
       <div class="speaker-note hidden">
-        Para cerrar, nuestra hoja de ruta hacia el próximo semestre es muy clara: en marzo implementamos la extracción en una sola pasada, en mayo conectamos el filtro de atención propio y en julio cerramos Seminario II comparando precisión, tiempo y memoria frente al enfoque tradicional en muestras reales, dejando para la etapa final de Tesis la validación extendida en las demás bases. Me encantaría escuchar sus comentarios, especialmente sobre estandarización de color entre laboratorios y sobre el equilibrio entre precisión y ahorro de recursos. ¡Muchas gracias!
+        Para cerrar, en Seminario II implementaremos el backbone truncado en capas intermedias conectado a la atención con compuerta y el clasificador, comparando precisión, interpretabilidad y velocidad frente al método tradicional por recortes en muestras reales. Quedo muy atento a sus preguntas y comentarios. ¡Muchas gracias!
       </div>
     </section>
 
@@ -1005,20 +1179,16 @@
 
     <div class="space-y-3 text-sm leading-relaxed text-slate-200">
       <div class="p-3.5 rounded-xl bg-slate-800/90 border-l-4 border-rose-500">
-        <strong class="text-rose-300">1. Señala arriba a la izquierda (El Problema y MIL — 25 seg):</strong><br />
-        «Cuando un hospital escanea una biopsia al microscopio, la imagen tiene millones de píxeles, pero el médico solo anota en la ficha si el paciente tiene o no la patología, sin marcar cada célula. El enfoque multi-instancia (MIL) trata toda la biopsia como una bolsa, pero hoy para analizarla suelen cortarla en miles de pedacitos, lo que satura hasta tarjetas gráficas de 24 GB.»
+        <strong class="text-rose-300">1. Por qué clasificar tejidos no es trivial + Bolsas MIL (30 seg):</strong><br />
+        «Distinguir perros y gatos lo hace un niño de 4 años, pero etiquetar tejidos médicos es complejísimo: son imágenes gigantescas por píxel, solo pueden marcarlas patólogos expertos, toma horas y muchas veces ni entre profesionales hay consenso. Por eso usamos el paradigma MIL: tratamos la biopsia como una bolsa que es positiva si al menos una región tiene patología y sana si ninguna está marcada, dándonos además interpretabilidad.»
       </div>
       <div class="p-3.5 rounded-xl bg-slate-800/90 border-l-4 border-amber-400">
-        <strong class="text-amber-300">2. Señala al centro-izquierda (Tu Aporte y los 4 Pasos — 35 seg):</strong><br />
-        «Nuestra propuesta evita cortar miles de parches de píxeles: pasamos la muestra en una sola pasada rápida hasta las capas intermedias de una red, que ya captan texturas celulares y contexto vecinal ahorrando cerca de 60 % de cálculo. Con eso formamos la bolsa y aplicamos un doble filtro de atención (Gated Attention) que ignora el tejido sano e ilumina dónde está el foco sospechoso.»
+        <strong class="text-amber-300">2. Características Intermedias + Las 3 Partes con Gated Attention (40 seg):</strong><br />
+        «En el MIL original las instancias son recortes de píxeles con información solo local que saturan la memoria. Nosotros modificamos la primera de las 3 partes del modelo (el Backbone) cortando una red preentrenada en sus capas intermedias en una sola pasada: esas capas ya concentran contexto vecinal y ahorran cerca de 60 % de cálculo. Luego, como en el Agregador ni un promedio ni un máximo sirven, usamos Atención con Compuerta para elegir la información interesante, descartar lo irrelevante y pasar un vector limpio al Clasificador.»
       </div>
       <div class="p-3.5 rounded-xl bg-slate-800/90 border-l-4 border-teal-400">
-        <strong class="text-teal-300">3. Señala a la derecha (Las 5 Bases Médicas — 25 seg):</strong><br />
-        «Como avance de Seminario I ya dejamos diseñado el método y auditados 31,4 GB en cinco bases reales de distintos tejidos y tamaños, cuidando separar estrictamente a los 81 pacientes individuales para no mezclar muestras de una misma persona.»
-      </div>
-      <div class="p-3.5 rounded-xl bg-slate-800/90 border-l-4 border-indigo-400">
-        <strong class="text-indigo-300">4. Señala abajo (Plan y Retroalimentación — 15 seg):</strong><br />
-        «El próximo semestre en Seminario II entrenaremos el modelo y mediremos precisión, tiempo y memoria frente al método clásico por recortes. Y si quieres ver los 18 papers que revisamos, están aquí mismo en el código QR.»
+        <strong class="text-teal-300">3. Cinco Bases Médicas y Plan a Seminario II (25 seg):</strong><br />
+        «En Seminario I dejamos validado este diseño y auditamos 31,4 GB en cinco bases reales (desde mama y ganglio hasta colon con 7 patólogos y láminas completas con máscaras), separando estrictamente a los 81 pacientes únicos para medir todo en Seminario II.»
       </div>
     </div>
   </div>
@@ -1028,10 +1198,10 @@
 <div id="gridModal">
   <div class="max-w-6xl mx-auto">
     <div class="flex items-center justify-between mb-5 text-white">
-      <h3 class="text-xl font-black">Índice de Diapositivas (13 Láminas)</h3>
+      <h3 class="text-xl font-black">Índice de Diapositivas (16 Láminas)</h3>
       <button onclick="toggleGrid()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-bold">Cerrar (Esc)</button>
     </div>
-    <div id="gridItems" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3"></div>
+    <div id="gridItems" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3"></div>
   </div>
 </div>
 
@@ -1088,49 +1258,49 @@
     document.getElementById('lightboxModal').classList.remove('open');
   }
 
-  // Simulador amigable de Doble Filtro (Slide 6)
+  // Simulador amigable de Atención con Compuerta (Slide 9)
   var SIM_CASES = {
     foco: {
       cells: [
-        { label: 'Sano', gate: '2 %', highlight: false },
-        { label: 'Sano', gate: '2 %', highlight: false },
-        { label: 'Sano', gate: '3 %', highlight: false },
-        { label: 'Sano', gate: '2 %', highlight: false },
-        { label: 'Sano', gate: '3 %', highlight: false },
-        { label: 'TUMOR', gate: '68 %', highlight: 'tumor' },
+        { label: 'Sana', gate: '2 %', highlight: false },
+        { label: 'Sana', gate: '2 %', highlight: false },
+        { label: 'Sana', gate: '3 %', highlight: false },
+        { label: 'Sana', gate: '2 %', highlight: false },
+        { label: 'Sana', gate: '3 %', highlight: false },
+        { label: 'PATOLOGÍA', gate: '68 %', highlight: 'tumor' },
         { label: 'Mancha', gate: '12 %', highlight: 'warn' },
-        { label: 'Sano', gate: '8 %', highlight: false }
+        { label: 'Sana', gate: '8 %', highlight: false }
       ],
-      mean: 'Falla: el tumor es solo 1 de 8 zonas y se diluye en el promedio.',
-      gated: 'Acierto: apaga la mancha (12 %) y concentra 68 % de atención en el tumor.'
+      mean: 'Falla: el foco es 1 de 8 instancias y se diluye al promediar.',
+      gated: 'Acierto: separa lo irrelevante (12 %) y focaliza 68 % en la patología.'
     },
     mancha: {
       cells: [
-        { label: 'Sano', gate: '12 %', highlight: false },
+        { label: 'Sana', gate: '12 %', highlight: false },
         { label: 'Mancha leve', gate: '14 %', highlight: 'warn' },
-        { label: 'Sano', gate: '12 %', highlight: false },
-        { label: 'Sano', gate: '12 %', highlight: false },
-        { label: 'Sano', gate: '13 %', highlight: false },
-        { label: 'Sano', gate: '12 %', highlight: false },
+        { label: 'Sana', gate: '12 %', highlight: false },
+        { label: 'Sana', gate: '12 %', highlight: false },
+        { label: 'Sana', gate: '13 %', highlight: false },
+        { label: 'Sana', gate: '12 %', highlight: false },
         { label: 'Borde tinta', gate: '13 %', highlight: 'warn' },
-        { label: 'Sano', gate: '12 %', highlight: false }
+        { label: 'Sana', gate: '12 %', highlight: false }
       ],
-      mean: 'Max-Pooling fallaría: daría falsa alarma de cáncer por el borde de tinta.',
-      gated: 'Acierto: el Inspector 2 (compuerta) cierra el paso a las manchas y predice Sano.'
+      mean: 'Max-Pooling fallaría: daría falsa alarma por el borde de tinta.',
+      gated: 'Acierto: la compuerta bloquea el ruido irrelevante y predice Bolsa Sana.'
     },
     sano: {
       cells: [
-        { label: 'Sano', gate: '12 %', highlight: false },
-        { label: 'Sano', gate: '13 %', highlight: false },
-        { label: 'Sano', gate: '12 %', highlight: false },
-        { label: 'Sano', gate: '13 %', highlight: false },
-        { label: 'Sano', gate: '12 %', highlight: false },
-        { label: 'Sano', gate: '13 %', highlight: false },
-        { label: 'Sano', gate: '12 %', highlight: false },
-        { label: 'Sano', gate: '13 %', highlight: false }
+        { label: 'Sana', gate: '12 %', highlight: false },
+        { label: 'Sana', gate: '13 %', highlight: false },
+        { label: 'Sana', gate: '12 %', highlight: false },
+        { label: 'Sana', gate: '13 %', highlight: false },
+        { label: 'Sana', gate: '12 %', highlight: false },
+        { label: 'Sana', gate: '13 %', highlight: false },
+        { label: 'Sana', gate: '12 %', highlight: false },
+        { label: 'Sana', gate: '13 %', highlight: false }
       ],
-      mean: 'Sano uniforme (sin anomalías).',
-      gated: 'Acierto: atención baja y pareja sin falsos focos encendidos.'
+      mean: 'Bolsa sana sin instancias marcadas.',
+      gated: 'Acierto: atención pareja sin falsos focos encendidos.'
     }
   };
 
