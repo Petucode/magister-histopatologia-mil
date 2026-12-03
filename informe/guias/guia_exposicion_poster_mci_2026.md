@@ -2,7 +2,7 @@
 
 > **Evento:** Jornadas de Investigación del Magíster en Ciencias de la Ingeniería (UDP)  
 > **Sesión:** Informática y Telecomunicaciones — Jueves 3 de diciembre de 2026, 14:00 a 16:00 hrs (Sala de Descanso FIC)  
-> **Presentación Interactiva Asociada (16 láminas):** [presentacion_poster_jornadas_mci_2026.html](../presentacion_poster_jornadas_mci_2026.html)  
+> **Presentación Interactiva Asociada (15 láminas):** [presentacion_poster_jornadas_mci_2026.html](../presentacion_poster_jornadas_mci_2026.html)  
 > **PowerPoint Nativo 16:9 (13 láminas):** [Presentacion_Poster_Jornadas_MCI_2026.pptx](../../poster/Presentacion_Poster_Jornadas_MCI_2026.pptx)  
 > **Ejemplo Real de Capa Intermedia (`ResNet-50`):** [ejemplo_capa_intermedia_cnn.png](../../figures/00_Resumen/ejemplo_capa_intermedia_cnn.png)  
 > **Afiche Oficial A1:** [Poster_Lucas_Vicuna_MCI_2026_A1.pdf](../../poster/Poster_Lucas_Vicuna_MCI_2026_A1.pdf)
